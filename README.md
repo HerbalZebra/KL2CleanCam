@@ -2,8 +2,6 @@
 
 ASI plugin for **Kane & Lynch 2: Dog Days** (Steam v1.2) that removes the camcorder post-processing, lens flares, light streaks, chromatic aberration, the timecode counter and camera shake, and adds an FOV multiplier.
 
-Nexus Mods: https://www.nexusmods.com/kaneandlynch2dogdays/mods/13
-
 ## Features
 
 - Removes the camcorder post-processing: film grain, compression blocks, motion smear, lens distortion, soft-focus blur and the rolling scanline band
@@ -15,7 +13,10 @@ Nexus Mods: https://www.nexusmods.com/kaneandlynch2dogdays/mods/13
 
 ## Installing (players)
 
-Download the ready-to-use release from Nexus Mods (link above) and follow the instructions there. In short: install KL2Fix first, then copy `KL2CleanCam.asi`, `KL2CleanCam.ini` and `main.ini` into the game folder.
+1. Install [KL2Fix](https://github.com/Tervel1337/KL2Fix) first.
+2. Build `KL2CleanCam.asi` (see Building below).
+3. Copy `KL2CleanCam.asi`, `KL2CleanCam.ini` and `main.ini` into the game folder (next to `KL2.exe`).
+4. Adjust the settings in `KL2CleanCam.ini` if you like; every feature can be switched off.
 
 Loaded by the Ultimate ASI Loader that comes with [KL2Fix](https://github.com/Tervel1337/KL2Fix) by Tervel1337.
 
