@@ -1,0 +1,7 @@
+LIBRARY kernel32.dll
+EXPORTS
+VirtualProtect@16
+GetPrivateProfileIntA@16
+GetPrivateProfileStringA@24
+GetModuleFileNameA@12
+GetModuleHandleA@4

@@ -1,0 +1,349 @@
+# zip|entry|offset|length|sha256 of original bytes|new bytes (hex:, zero:N or file:)|description
+Scenes\Locations\L00\L00_Main.zip|Scenes/Locations/L00/L00_Main.prp|394803|4|2ced0539cd40425329f8cb5c025ba654a4c34ef4be0232c403c0988badd7e4bb|zero:4|HG_M-77B growth 0.65 -> 0
+Scenes\Locations\L00\L00_Main.zip|Scenes/Locations/L00/L00_Main.prp|394808|4|ea2845900b5856c9bf354b1aa9761b5aa6888e5ed61738fe9579ca42bc0f6054|zero:4|HG_M-77B min cone 3.0 -> 0
+Scenes\Locations\L00\L00_Main.zip|Scenes/Locations/L00/L00_Main.prp|394813|4|80c8a717ccd70c8809eb78e6a9591c003e11c721fe0ccaf62fd592abda1a5593|zero:4|HG_M-77B max cone 10.0 -> 0
+Scenes\Locations\L00\L00_Main.zip|Scenes/Locations/L00/L00_Main.prp|396179|4|e0fb2d87992a9fc79e7729163ad2aea5efbf14806711292c8c46e873bac1a253|zero:4|Rifle_Type95_C growth 0.4 -> 0
+Scenes\Locations\L00\L00_Main.zip|Scenes/Locations/L00/L00_Main.prp|396184|4|80c8a717ccd70c8809eb78e6a9591c003e11c721fe0ccaf62fd592abda1a5593|zero:4|Rifle_Type95_C min cone 10.0 -> 0
+Scenes\Locations\L00\L00_Main.zip|Scenes/Locations/L00/L00_Main.prp|396189|4|8502957747a29907927566be940a9b39fee0a15dd471ba428eb9eedd15aa80e7|zero:4|Rifle_Type95_C max cone 20.0 -> 0
+Scenes\Locations\L00\L00_Main.zip|Scenes/Locations/L00/L00_Main.prp|397555|4|d99e58435243d9fef9c88273b8d553b4fba4d0baf8009d29eae74fa99e0d9f57|zero:4|HG_M9Beretta growth 0.5 -> 0
+Scenes\Locations\L00\L00_Main.zip|Scenes/Locations/L00/L00_Main.prp|397560|4|4f4b9b7d8b86633e2824e2f439819357b0cd010ab410ea1a691b12c5f94e91e0|zero:4|HG_M9Beretta min cone 4.0 -> 0
+Scenes\Locations\L00\L00_Main.zip|Scenes/Locations/L00/L00_Main.prp|397565|4|d9fc8a51763953481a1808af3156bcb8144c2f925e96dec623c886f6d9d975b2|zero:4|HG_M9Beretta max cone 12.0 -> 0
+Scenes\Locations\L01\L01_Main.zip|Scenes/Locations/L01/L01_Main.prp|1263555|4|d99e58435243d9fef9c88273b8d553b4fba4d0baf8009d29eae74fa99e0d9f57|zero:4|HG_M9Beretta growth 0.5 -> 0
+Scenes\Locations\L01\L01_Main.zip|Scenes/Locations/L01/L01_Main.prp|1263560|4|4f4b9b7d8b86633e2824e2f439819357b0cd010ab410ea1a691b12c5f94e91e0|zero:4|HG_M9Beretta min cone 4.0 -> 0
+Scenes\Locations\L01\L01_Main.zip|Scenes/Locations/L01/L01_Main.prp|1263565|4|d9fc8a51763953481a1808af3156bcb8144c2f925e96dec623c886f6d9d975b2|zero:4|HG_M9Beretta max cone 12.0 -> 0
+Scenes\Locations\L01\L01_Main.zip|Scenes/Locations/L01/L01_Main.prp|1264931|4|2ced0539cd40425329f8cb5c025ba654a4c34ef4be0232c403c0988badd7e4bb|zero:4|HG_M-77B growth 0.65 -> 0
+Scenes\Locations\L01\L01_Main.zip|Scenes/Locations/L01/L01_Main.prp|1264936|4|ea2845900b5856c9bf354b1aa9761b5aa6888e5ed61738fe9579ca42bc0f6054|zero:4|HG_M-77B min cone 3.0 -> 0
+Scenes\Locations\L01\L01_Main.zip|Scenes/Locations/L01/L01_Main.prp|1264941|4|80c8a717ccd70c8809eb78e6a9591c003e11c721fe0ccaf62fd592abda1a5593|zero:4|HG_M-77B max cone 10.0 -> 0
+Scenes\Locations\L01\L01_Main.zip|Scenes/Locations/L01/L01_Main.prp|1267683|4|42cbbe7ad6950d50bb1d8381d7e2d7f9e49ac53d0134e46b5852e49d0cdc66b7|zero:4|SMG_SA61 growth 1.7 -> 0
+Scenes\Locations\L01\L01_Main.zip|Scenes/Locations/L01/L01_Main.prp|1267688|4|ea2845900b5856c9bf354b1aa9761b5aa6888e5ed61738fe9579ca42bc0f6054|zero:4|SMG_SA61 min cone 3.0 -> 0
+Scenes\Locations\L01\L01_Main.zip|Scenes/Locations/L01/L01_Main.prp|1267693|4|5eaa5c1a4fa99cf34af94ccef42ea122dbc921d2498f68c20bf9b4d5150f5083|zero:4|SMG_SA61 max cone 9.0 -> 0
+Scenes\Locations\L01\L01_Main.zip|Scenes/Locations/L01/L01_Main.prp|1269063|4|45a6d738a7607576d3fe0862200bc67b10c12d5ed74167b4d5d5a708974c0f32|zero:4|HG_Revolver_Police growth 0.3 -> 0
+Scenes\Locations\L01\L01_Main.zip|Scenes/Locations/L01/L01_Main.prp|1269068|4|fca31f1667a6aa1bba12fca4e4ea1becd503379d80da3213af07f6cc5702828d|zero:4|HG_Revolver_Police min cone 5.0 -> 0
+Scenes\Locations\L01\L01_Main.zip|Scenes/Locations/L01/L01_Main.prp|1269073|4|d1cdfd55e80b5249a84a882e400ceca275ca5e3aaf1de635adcb7d6d8593a10b|zero:4|HG_Revolver_Police max cone 13.0 -> 0
+Scenes\Locations\L01\L01_Main.zip|Scenes/Locations/L01/L01_Main.prp|1270334|4|bbe1d6b54f890c9431839072d39fcb11e98717384223934286b95f5c23a7dfa8|zero:4|SMG_MAC_10 growth 1.8 -> 0
+Scenes\Locations\L01\L01_Main.zip|Scenes/Locations/L01/L01_Main.prp|1270339|4|4f4b9b7d8b86633e2824e2f439819357b0cd010ab410ea1a691b12c5f94e91e0|zero:4|SMG_MAC_10 min cone 4.0 -> 0
+Scenes\Locations\L01\L01_Main.zip|Scenes/Locations/L01/L01_Main.prp|1270344|4|80c8a717ccd70c8809eb78e6a9591c003e11c721fe0ccaf62fd592abda1a5593|zero:4|SMG_MAC_10 max cone 10.0 -> 0
+Scenes\Locations\L01\L01_Main.zip|Scenes/Locations/L01/L01_Main.prp|1271710|4|42cbbe7ad6950d50bb1d8381d7e2d7f9e49ac53d0134e46b5852e49d0cdc66b7|zero:4|SMG_MPi69 growth 1.7 -> 0
+Scenes\Locations\L01\L01_Main.zip|Scenes/Locations/L01/L01_Main.prp|1271715|4|4f4b9b7d8b86633e2824e2f439819357b0cd010ab410ea1a691b12c5f94e91e0|zero:4|SMG_MPi69 min cone 4.0 -> 0
+Scenes\Locations\L01\L01_Main.zip|Scenes/Locations/L01/L01_Main.prp|1271720|4|80c8a717ccd70c8809eb78e6a9591c003e11c721fe0ccaf62fd592abda1a5593|zero:4|SMG_MPi69 max cone 10.0 -> 0
+Scenes\Locations\L01\L01_Main.zip|Scenes/Locations/L01/L01_Main.prp|1273086|4|5d96a77c55b4ac1eea2d77815396c4349292b85e3b07beaca6aff933e7ef8752|zero:4|HG_DesertEagle growth 0.2 -> 0
+Scenes\Locations\L01\L01_Main.zip|Scenes/Locations/L01/L01_Main.prp|1273091|4|fedcca07b1ccdacce623cb6d8afdeed0314e8508d763e228871f18d4e0ebb7c4|zero:4|HG_DesertEagle min cone 6.0 -> 0
+Scenes\Locations\L01\L01_Main.zip|Scenes/Locations/L01/L01_Main.prp|1273096|4|f523ae6cdb082f6b242c14aa86c0925f29e3671f98c7c283ebafedad2cd40838|zero:4|HG_DesertEagle max cone 14.0 -> 0
+Scenes\Locations\L01\L01_Main.zip|Scenes/Locations/L01/L01_Main.prp|1274462|4|2ced0539cd40425329f8cb5c025ba654a4c34ef4be0232c403c0988badd7e4bb|zero:4|HG_M-77B growth 0.65 -> 0
+Scenes\Locations\L01\L01_Main.zip|Scenes/Locations/L01/L01_Main.prp|1274467|4|ea2845900b5856c9bf354b1aa9761b5aa6888e5ed61738fe9579ca42bc0f6054|zero:4|HG_M-77B min cone 3.0 -> 0
+Scenes\Locations\L01\L01_Main.zip|Scenes/Locations/L01/L01_Main.prp|1274472|4|80c8a717ccd70c8809eb78e6a9591c003e11c721fe0ccaf62fd592abda1a5593|zero:4|HG_M-77B max cone 10.0 -> 0
+Scenes\Locations\L02\L02_Main.zip|Scenes/Locations/L02/L02_Main.prp|1446916|4|2ced0539cd40425329f8cb5c025ba654a4c34ef4be0232c403c0988badd7e4bb|zero:4|HG_M-77B growth 0.65 -> 0
+Scenes\Locations\L02\L02_Main.zip|Scenes/Locations/L02/L02_Main.prp|1446921|4|ea2845900b5856c9bf354b1aa9761b5aa6888e5ed61738fe9579ca42bc0f6054|zero:4|HG_M-77B min cone 3.0 -> 0
+Scenes\Locations\L02\L02_Main.zip|Scenes/Locations/L02/L02_Main.prp|1446926|4|80c8a717ccd70c8809eb78e6a9591c003e11c721fe0ccaf62fd592abda1a5593|zero:4|HG_M-77B max cone 10.0 -> 0
+Scenes\Locations\L02\L02_Main.zip|Scenes/Locations/L02/L02_Main.prp|1451044|4|42cbbe7ad6950d50bb1d8381d7e2d7f9e49ac53d0134e46b5852e49d0cdc66b7|zero:4|SMG_SA61 growth 1.7 -> 0
+Scenes\Locations\L02\L02_Main.zip|Scenes/Locations/L02/L02_Main.prp|1451049|4|ea2845900b5856c9bf354b1aa9761b5aa6888e5ed61738fe9579ca42bc0f6054|zero:4|SMG_SA61 min cone 3.0 -> 0
+Scenes\Locations\L02\L02_Main.zip|Scenes/Locations/L02/L02_Main.prp|1451054|4|5eaa5c1a4fa99cf34af94ccef42ea122dbc921d2498f68c20bf9b4d5150f5083|zero:4|SMG_SA61 max cone 9.0 -> 0
+Scenes\Locations\L02\L02_Main.zip|Scenes/Locations/L02/L02_Main.prp|1452424|4|45a6d738a7607576d3fe0862200bc67b10c12d5ed74167b4d5d5a708974c0f32|zero:4|HG_Revolver_Police growth 0.3 -> 0
+Scenes\Locations\L02\L02_Main.zip|Scenes/Locations/L02/L02_Main.prp|1452429|4|fca31f1667a6aa1bba12fca4e4ea1becd503379d80da3213af07f6cc5702828d|zero:4|HG_Revolver_Police min cone 5.0 -> 0
+Scenes\Locations\L02\L02_Main.zip|Scenes/Locations/L02/L02_Main.prp|1452434|4|d1cdfd55e80b5249a84a882e400ceca275ca5e3aaf1de635adcb7d6d8593a10b|zero:4|HG_Revolver_Police max cone 13.0 -> 0
+Scenes\Locations\L02\L02_Main.zip|Scenes/Locations/L02/L02_Main.prp|1453695|4|bbe1d6b54f890c9431839072d39fcb11e98717384223934286b95f5c23a7dfa8|zero:4|SMG_MAC_10 growth 1.8 -> 0
+Scenes\Locations\L02\L02_Main.zip|Scenes/Locations/L02/L02_Main.prp|1453700|4|4f4b9b7d8b86633e2824e2f439819357b0cd010ab410ea1a691b12c5f94e91e0|zero:4|SMG_MAC_10 min cone 4.0 -> 0
+Scenes\Locations\L02\L02_Main.zip|Scenes/Locations/L02/L02_Main.prp|1453705|4|80c8a717ccd70c8809eb78e6a9591c003e11c721fe0ccaf62fd592abda1a5593|zero:4|SMG_MAC_10 max cone 10.0 -> 0
+Scenes\Locations\L02\L02_Main.zip|Scenes/Locations/L02/L02_Main.prp|1455071|4|030a1a64b337c633d995221728d15e8b0d086cc0dcf4557205111b089b04464d|zero:4|SMG_Type79 growth 0.8 -> 0
+Scenes\Locations\L02\L02_Main.zip|Scenes/Locations/L02/L02_Main.prp|1455076|4|fca31f1667a6aa1bba12fca4e4ea1becd503379d80da3213af07f6cc5702828d|zero:4|SMG_Type79 min cone 5.0 -> 0
+Scenes\Locations\L02\L02_Main.zip|Scenes/Locations/L02/L02_Main.prp|1455081|4|d9fc8a51763953481a1808af3156bcb8144c2f925e96dec623c886f6d9d975b2|zero:4|SMG_Type79 max cone 12.0 -> 0
+Scenes\Locations\L02\L02_Main.zip|Scenes/Locations/L02/L02_Main.prp|1456447|4|5d96a77c55b4ac1eea2d77815396c4349292b85e3b07beaca6aff933e7ef8752|zero:4|HG_DesertEagle growth 0.2 -> 0
+Scenes\Locations\L02\L02_Main.zip|Scenes/Locations/L02/L02_Main.prp|1456452|4|fedcca07b1ccdacce623cb6d8afdeed0314e8508d763e228871f18d4e0ebb7c4|zero:4|HG_DesertEagle min cone 6.0 -> 0
+Scenes\Locations\L02\L02_Main.zip|Scenes/Locations/L02/L02_Main.prp|1456457|4|f523ae6cdb082f6b242c14aa86c0925f29e3671f98c7c283ebafedad2cd40838|zero:4|HG_DesertEagle max cone 14.0 -> 0
+Scenes\Locations\L02\L02_Main.zip|Scenes/Locations/L02/L02_Main.prp|1457823|4|d99e58435243d9fef9c88273b8d553b4fba4d0baf8009d29eae74fa99e0d9f57|zero:4|HG_M9Beretta growth 0.5 -> 0
+Scenes\Locations\L02\L02_Main.zip|Scenes/Locations/L02/L02_Main.prp|1457828|4|4f4b9b7d8b86633e2824e2f439819357b0cd010ab410ea1a691b12c5f94e91e0|zero:4|HG_M9Beretta min cone 4.0 -> 0
+Scenes\Locations\L02\L02_Main.zip|Scenes/Locations/L02/L02_Main.prp|1457833|4|d9fc8a51763953481a1808af3156bcb8144c2f925e96dec623c886f6d9d975b2|zero:4|HG_M9Beretta max cone 12.0 -> 0
+Scenes\Locations\L02\L02_Main.zip|Scenes/Locations/L02/L02_Main.prp|1459199|4|2ced0539cd40425329f8cb5c025ba654a4c34ef4be0232c403c0988badd7e4bb|zero:4|HG_M-77B growth 0.65 -> 0
+Scenes\Locations\L02\L02_Main.zip|Scenes/Locations/L02/L02_Main.prp|1459204|4|ea2845900b5856c9bf354b1aa9761b5aa6888e5ed61738fe9579ca42bc0f6054|zero:4|HG_M-77B min cone 3.0 -> 0
+Scenes\Locations\L02\L02_Main.zip|Scenes/Locations/L02/L02_Main.prp|1459209|4|80c8a717ccd70c8809eb78e6a9591c003e11c721fe0ccaf62fd592abda1a5593|zero:4|HG_M-77B max cone 10.0 -> 0
+Scenes\Locations\L03\L03_Main.zip|Scenes/Locations/L03/L03_Main.prp|1249986|4|2ced0539cd40425329f8cb5c025ba654a4c34ef4be0232c403c0988badd7e4bb|zero:4|HG_M-77B growth 0.65 -> 0
+Scenes\Locations\L03\L03_Main.zip|Scenes/Locations/L03/L03_Main.prp|1249991|4|ea2845900b5856c9bf354b1aa9761b5aa6888e5ed61738fe9579ca42bc0f6054|zero:4|HG_M-77B min cone 3.0 -> 0
+Scenes\Locations\L03\L03_Main.zip|Scenes/Locations/L03/L03_Main.prp|1249996|4|80c8a717ccd70c8809eb78e6a9591c003e11c721fe0ccaf62fd592abda1a5593|zero:4|HG_M-77B max cone 10.0 -> 0
+Scenes\Locations\L03\L03_Main.zip|Scenes/Locations/L03/L03_Main.prp|1254114|4|42cbbe7ad6950d50bb1d8381d7e2d7f9e49ac53d0134e46b5852e49d0cdc66b7|zero:4|SMG_SA61 growth 1.7 -> 0
+Scenes\Locations\L03\L03_Main.zip|Scenes/Locations/L03/L03_Main.prp|1254119|4|ea2845900b5856c9bf354b1aa9761b5aa6888e5ed61738fe9579ca42bc0f6054|zero:4|SMG_SA61 min cone 3.0 -> 0
+Scenes\Locations\L03\L03_Main.zip|Scenes/Locations/L03/L03_Main.prp|1254124|4|5eaa5c1a4fa99cf34af94ccef42ea122dbc921d2498f68c20bf9b4d5150f5083|zero:4|SMG_SA61 max cone 9.0 -> 0
+Scenes\Locations\L03\L03_Main.zip|Scenes/Locations/L03/L03_Main.prp|1255494|4|45a6d738a7607576d3fe0862200bc67b10c12d5ed74167b4d5d5a708974c0f32|zero:4|HG_Revolver_Police growth 0.3 -> 0
+Scenes\Locations\L03\L03_Main.zip|Scenes/Locations/L03/L03_Main.prp|1255499|4|fca31f1667a6aa1bba12fca4e4ea1becd503379d80da3213af07f6cc5702828d|zero:4|HG_Revolver_Police min cone 5.0 -> 0
+Scenes\Locations\L03\L03_Main.zip|Scenes/Locations/L03/L03_Main.prp|1255504|4|d1cdfd55e80b5249a84a882e400ceca275ca5e3aaf1de635adcb7d6d8593a10b|zero:4|HG_Revolver_Police max cone 13.0 -> 0
+Scenes\Locations\L03\L03_Main.zip|Scenes/Locations/L03/L03_Main.prp|1256765|4|bbe1d6b54f890c9431839072d39fcb11e98717384223934286b95f5c23a7dfa8|zero:4|SMG_MAC_10 growth 1.8 -> 0
+Scenes\Locations\L03\L03_Main.zip|Scenes/Locations/L03/L03_Main.prp|1256770|4|4f4b9b7d8b86633e2824e2f439819357b0cd010ab410ea1a691b12c5f94e91e0|zero:4|SMG_MAC_10 min cone 4.0 -> 0
+Scenes\Locations\L03\L03_Main.zip|Scenes/Locations/L03/L03_Main.prp|1256775|4|80c8a717ccd70c8809eb78e6a9591c003e11c721fe0ccaf62fd592abda1a5593|zero:4|SMG_MAC_10 max cone 10.0 -> 0
+Scenes\Locations\L03\L03_Main.zip|Scenes/Locations/L03/L03_Main.prp|1258141|4|2f0d6f3d65a7e28c4223e4389106e46f1e9010a2bd724d35f9794cb8a86d7c68|zero:4|Rifle_zastavam85 growth 0.7 -> 0
+Scenes\Locations\L03\L03_Main.zip|Scenes/Locations/L03/L03_Main.prp|1258146|4|fedcca07b1ccdacce623cb6d8afdeed0314e8508d763e228871f18d4e0ebb7c4|zero:4|Rifle_zastavam85 min cone 6.0 -> 0
+Scenes\Locations\L03\L03_Main.zip|Scenes/Locations/L03/L03_Main.prp|1258151|4|f523ae6cdb082f6b242c14aa86c0925f29e3671f98c7c283ebafedad2cd40838|zero:4|Rifle_zastavam85 max cone 14.0 -> 0
+Scenes\Locations\L03\L03_Main.zip|Scenes/Locations/L03/L03_Main.prp|1259517|4|030a1a64b337c633d995221728d15e8b0d086cc0dcf4557205111b089b04464d|zero:4|SMG_Type79 growth 0.8 -> 0
+Scenes\Locations\L03\L03_Main.zip|Scenes/Locations/L03/L03_Main.prp|1259522|4|fca31f1667a6aa1bba12fca4e4ea1becd503379d80da3213af07f6cc5702828d|zero:4|SMG_Type79 min cone 5.0 -> 0
+Scenes\Locations\L03\L03_Main.zip|Scenes/Locations/L03/L03_Main.prp|1259527|4|d9fc8a51763953481a1808af3156bcb8144c2f925e96dec623c886f6d9d975b2|zero:4|SMG_Type79 max cone 12.0 -> 0
+Scenes\Locations\L03\L03_Main.zip|Scenes/Locations/L03/L03_Main.prp|1260893|4|5d96a77c55b4ac1eea2d77815396c4349292b85e3b07beaca6aff933e7ef8752|zero:4|HG_DesertEagle growth 0.2 -> 0
+Scenes\Locations\L03\L03_Main.zip|Scenes/Locations/L03/L03_Main.prp|1260898|4|fedcca07b1ccdacce623cb6d8afdeed0314e8508d763e228871f18d4e0ebb7c4|zero:4|HG_DesertEagle min cone 6.0 -> 0
+Scenes\Locations\L03\L03_Main.zip|Scenes/Locations/L03/L03_Main.prp|1260903|4|f523ae6cdb082f6b242c14aa86c0925f29e3671f98c7c283ebafedad2cd40838|zero:4|HG_DesertEagle max cone 14.0 -> 0
+Scenes\Locations\L03\L03_Main.zip|Scenes/Locations/L03/L03_Main.prp|1262269|4|d99e58435243d9fef9c88273b8d553b4fba4d0baf8009d29eae74fa99e0d9f57|zero:4|HG_M9Beretta growth 0.5 -> 0
+Scenes\Locations\L03\L03_Main.zip|Scenes/Locations/L03/L03_Main.prp|1262274|4|4f4b9b7d8b86633e2824e2f439819357b0cd010ab410ea1a691b12c5f94e91e0|zero:4|HG_M9Beretta min cone 4.0 -> 0
+Scenes\Locations\L03\L03_Main.zip|Scenes/Locations/L03/L03_Main.prp|1262279|4|d9fc8a51763953481a1808af3156bcb8144c2f925e96dec623c886f6d9d975b2|zero:4|HG_M9Beretta max cone 12.0 -> 0
+Scenes\Locations\L03\L03_Main.zip|Scenes/Locations/L03/L03_Main.prp|1263645|4|2ced0539cd40425329f8cb5c025ba654a4c34ef4be0232c403c0988badd7e4bb|zero:4|HG_M-77B growth 0.65 -> 0
+Scenes\Locations\L03\L03_Main.zip|Scenes/Locations/L03/L03_Main.prp|1263650|4|ea2845900b5856c9bf354b1aa9761b5aa6888e5ed61738fe9579ca42bc0f6054|zero:4|HG_M-77B min cone 3.0 -> 0
+Scenes\Locations\L03\L03_Main.zip|Scenes/Locations/L03/L03_Main.prp|1263655|4|80c8a717ccd70c8809eb78e6a9591c003e11c721fe0ccaf62fd592abda1a5593|zero:4|HG_M-77B max cone 10.0 -> 0
+Scenes\Locations\L04\L04_Main.zip|Scenes/Locations/L04/L04_Main.prp|1322128|4|d99e58435243d9fef9c88273b8d553b4fba4d0baf8009d29eae74fa99e0d9f57|zero:4|HG_M9Beretta growth 0.5 -> 0
+Scenes\Locations\L04\L04_Main.zip|Scenes/Locations/L04/L04_Main.prp|1322133|4|4f4b9b7d8b86633e2824e2f439819357b0cd010ab410ea1a691b12c5f94e91e0|zero:4|HG_M9Beretta min cone 4.0 -> 0
+Scenes\Locations\L04\L04_Main.zip|Scenes/Locations/L04/L04_Main.prp|1322138|4|d9fc8a51763953481a1808af3156bcb8144c2f925e96dec623c886f6d9d975b2|zero:4|HG_M9Beretta max cone 12.0 -> 0
+Scenes\Locations\L04\L04_Main.zip|Scenes/Locations/L04/L04_Main.prp|1326256|4|42cbbe7ad6950d50bb1d8381d7e2d7f9e49ac53d0134e46b5852e49d0cdc66b7|zero:4|SMG_SA61 growth 1.7 -> 0
+Scenes\Locations\L04\L04_Main.zip|Scenes/Locations/L04/L04_Main.prp|1326261|4|ea2845900b5856c9bf354b1aa9761b5aa6888e5ed61738fe9579ca42bc0f6054|zero:4|SMG_SA61 min cone 3.0 -> 0
+Scenes\Locations\L04\L04_Main.zip|Scenes/Locations/L04/L04_Main.prp|1326266|4|5eaa5c1a4fa99cf34af94ccef42ea122dbc921d2498f68c20bf9b4d5150f5083|zero:4|SMG_SA61 max cone 9.0 -> 0
+Scenes\Locations\L04\L04_Main.zip|Scenes/Locations/L04/L04_Main.prp|1327636|4|45a6d738a7607576d3fe0862200bc67b10c12d5ed74167b4d5d5a708974c0f32|zero:4|HG_Revolver_Police growth 0.3 -> 0
+Scenes\Locations\L04\L04_Main.zip|Scenes/Locations/L04/L04_Main.prp|1327641|4|fca31f1667a6aa1bba12fca4e4ea1becd503379d80da3213af07f6cc5702828d|zero:4|HG_Revolver_Police min cone 5.0 -> 0
+Scenes\Locations\L04\L04_Main.zip|Scenes/Locations/L04/L04_Main.prp|1327646|4|d1cdfd55e80b5249a84a882e400ceca275ca5e3aaf1de635adcb7d6d8593a10b|zero:4|HG_Revolver_Police max cone 13.0 -> 0
+Scenes\Locations\L04\L04_Main.zip|Scenes/Locations/L04/L04_Main.prp|1328907|4|bbe1d6b54f890c9431839072d39fcb11e98717384223934286b95f5c23a7dfa8|zero:4|SMG_MAC_10 growth 1.8 -> 0
+Scenes\Locations\L04\L04_Main.zip|Scenes/Locations/L04/L04_Main.prp|1328912|4|4f4b9b7d8b86633e2824e2f439819357b0cd010ab410ea1a691b12c5f94e91e0|zero:4|SMG_MAC_10 min cone 4.0 -> 0
+Scenes\Locations\L04\L04_Main.zip|Scenes/Locations/L04/L04_Main.prp|1328917|4|80c8a717ccd70c8809eb78e6a9591c003e11c721fe0ccaf62fd592abda1a5593|zero:4|SMG_MAC_10 max cone 10.0 -> 0
+Scenes\Locations\L04\L04_Main.zip|Scenes/Locations/L04/L04_Main.prp|1330283|4|7976acfbc3de10e4e4720f1fe68a3621615536679ef373fd7d6df906c8c86dc4|zero:4|SMG_HK_sp89 growth 1.6 -> 0
+Scenes\Locations\L04\L04_Main.zip|Scenes/Locations/L04/L04_Main.prp|1330288|4|fca31f1667a6aa1bba12fca4e4ea1becd503379d80da3213af07f6cc5702828d|zero:4|SMG_HK_sp89 min cone 5.0 -> 0
+Scenes\Locations\L04\L04_Main.zip|Scenes/Locations/L04/L04_Main.prp|1330293|4|d9fc8a51763953481a1808af3156bcb8144c2f925e96dec623c886f6d9d975b2|zero:4|SMG_HK_sp89 max cone 12.0 -> 0
+Scenes\Locations\L04\L04_Main.zip|Scenes/Locations/L04/L04_Main.prp|1331659|4|2f0d6f3d65a7e28c4223e4389106e46f1e9010a2bd724d35f9794cb8a86d7c68|zero:4|Rifle_zastavam85 growth 0.7 -> 0
+Scenes\Locations\L04\L04_Main.zip|Scenes/Locations/L04/L04_Main.prp|1331664|4|fedcca07b1ccdacce623cb6d8afdeed0314e8508d763e228871f18d4e0ebb7c4|zero:4|Rifle_zastavam85 min cone 6.0 -> 0
+Scenes\Locations\L04\L04_Main.zip|Scenes/Locations/L04/L04_Main.prp|1331669|4|f523ae6cdb082f6b242c14aa86c0925f29e3671f98c7c283ebafedad2cd40838|zero:4|Rifle_zastavam85 max cone 14.0 -> 0
+Scenes\Locations\L04\L04_Main.zip|Scenes/Locations/L04/L04_Main.prp|1333035|4|030a1a64b337c633d995221728d15e8b0d086cc0dcf4557205111b089b04464d|zero:4|SMG_Type79 growth 0.8 -> 0
+Scenes\Locations\L04\L04_Main.zip|Scenes/Locations/L04/L04_Main.prp|1333040|4|fca31f1667a6aa1bba12fca4e4ea1becd503379d80da3213af07f6cc5702828d|zero:4|SMG_Type79 min cone 5.0 -> 0
+Scenes\Locations\L04\L04_Main.zip|Scenes/Locations/L04/L04_Main.prp|1333045|4|d9fc8a51763953481a1808af3156bcb8144c2f925e96dec623c886f6d9d975b2|zero:4|SMG_Type79 max cone 12.0 -> 0
+Scenes\Locations\L04\L04_Main.zip|Scenes/Locations/L04/L04_Main.prp|1334411|4|2f0d6f3d65a7e28c4223e4389106e46f1e9010a2bd724d35f9794cb8a86d7c68|zero:4|SMG_Type05 growth 0.7 -> 0
+Scenes\Locations\L04\L04_Main.zip|Scenes/Locations/L04/L04_Main.prp|1334416|4|03e3c2420f5066a5fa6e36735ed8cc4f6a251046263e1a6024f009deeee3b952|zero:4|SMG_Type05 min cone 8.0 -> 0
+Scenes\Locations\L04\L04_Main.zip|Scenes/Locations/L04/L04_Main.prp|1334421|4|1ad3b99b167daa0cd4b231cd3584ca2f6b81a26323ede5d0ac662402e2835030|zero:4|SMG_Type05 max cone 18.0 -> 0
+Scenes\Locations\L04\L04_Main.zip|Scenes/Locations/L04/L04_Main.prp|1335787|4|5d96a77c55b4ac1eea2d77815396c4349292b85e3b07beaca6aff933e7ef8752|zero:4|HG_DesertEagle growth 0.2 -> 0
+Scenes\Locations\L04\L04_Main.zip|Scenes/Locations/L04/L04_Main.prp|1335792|4|fedcca07b1ccdacce623cb6d8afdeed0314e8508d763e228871f18d4e0ebb7c4|zero:4|HG_DesertEagle min cone 6.0 -> 0
+Scenes\Locations\L04\L04_Main.zip|Scenes/Locations/L04/L04_Main.prp|1335797|4|f523ae6cdb082f6b242c14aa86c0925f29e3671f98c7c283ebafedad2cd40838|zero:4|HG_DesertEagle max cone 14.0 -> 0
+Scenes\Locations\L04\L04_Main.zip|Scenes/Locations/L04/L04_Main.prp|1337163|4|d99e58435243d9fef9c88273b8d553b4fba4d0baf8009d29eae74fa99e0d9f57|zero:4|HG_M9Beretta growth 0.5 -> 0
+Scenes\Locations\L04\L04_Main.zip|Scenes/Locations/L04/L04_Main.prp|1337168|4|4f4b9b7d8b86633e2824e2f439819357b0cd010ab410ea1a691b12c5f94e91e0|zero:4|HG_M9Beretta min cone 4.0 -> 0
+Scenes\Locations\L04\L04_Main.zip|Scenes/Locations/L04/L04_Main.prp|1337173|4|d9fc8a51763953481a1808af3156bcb8144c2f925e96dec623c886f6d9d975b2|zero:4|HG_M9Beretta max cone 12.0 -> 0
+Scenes\Locations\L04\L04_Main.zip|Scenes/Locations/L04/L04_Main.prp|1338539|4|2ced0539cd40425329f8cb5c025ba654a4c34ef4be0232c403c0988badd7e4bb|zero:4|HG_M-77B growth 0.65 -> 0
+Scenes\Locations\L04\L04_Main.zip|Scenes/Locations/L04/L04_Main.prp|1338544|4|ea2845900b5856c9bf354b1aa9761b5aa6888e5ed61738fe9579ca42bc0f6054|zero:4|HG_M-77B min cone 3.0 -> 0
+Scenes\Locations\L04\L04_Main.zip|Scenes/Locations/L04/L04_Main.prp|1338549|4|80c8a717ccd70c8809eb78e6a9591c003e11c721fe0ccaf62fd592abda1a5593|zero:4|HG_M-77B max cone 10.0 -> 0
+Scenes\Locations\L04\L04_Main.zip|Scenes/Locations/L04/L04_Main.prp|1339915|4|c1fe02afdb071158fc0a6fbae7297ea436048f2942b13332de3985be052e24a1|zero:4|Rifle_Type88 growth 0.35 -> 0
+Scenes\Locations\L04\L04_Main.zip|Scenes/Locations/L04/L04_Main.prp|1339920|4|8502957747a29907927566be940a9b39fee0a15dd471ba428eb9eedd15aa80e7|zero:4|Rifle_Type88 min cone 20.0 -> 0
+Scenes\Locations\L04\L04_Main.zip|Scenes/Locations/L04/L04_Main.prp|1339925|4|5d5d32c7cf8e2ca77d9af6bf35a0ba5cd09074ccb4f3871aba6f67420b324a57|zero:4|Rifle_Type88 max cone 40.0 -> 0
+Scenes\Locations\L04\L04_Main.zip|Scenes/Locations/L04/L04_Main.prp|1341291|4|0b9d79ff0fc4d0a77ef398763bbe45c445501e826219f2b6a1aa709411ab631d|zero:4|Rifle_Type88_S growth 0.05 -> 0
+Scenes\Locations\L04\L04_Main.zip|Scenes/Locations/L04/L04_Main.prp|1341296|4|8502957747a29907927566be940a9b39fee0a15dd471ba428eb9eedd15aa80e7|zero:4|Rifle_Type88_S min cone 20.0 -> 0
+Scenes\Locations\L04\L04_Main.zip|Scenes/Locations/L04/L04_Main.prp|1341301|4|5d5d32c7cf8e2ca77d9af6bf35a0ba5cd09074ccb4f3871aba6f67420b324a57|zero:4|Rifle_Type88_S max cone 40.0 -> 0
+Scenes\Locations\L05\L05_Main.zip|Scenes/Locations/L05/L05_Main.prp|855658|4|2ced0539cd40425329f8cb5c025ba654a4c34ef4be0232c403c0988badd7e4bb|zero:4|HG_M-77B growth 0.65 -> 0
+Scenes\Locations\L05\L05_Main.zip|Scenes/Locations/L05/L05_Main.prp|855663|4|ea2845900b5856c9bf354b1aa9761b5aa6888e5ed61738fe9579ca42bc0f6054|zero:4|HG_M-77B min cone 3.0 -> 0
+Scenes\Locations\L05\L05_Main.zip|Scenes/Locations/L05/L05_Main.prp|855668|4|80c8a717ccd70c8809eb78e6a9591c003e11c721fe0ccaf62fd592abda1a5593|zero:4|HG_M-77B max cone 10.0 -> 0
+Scenes\Locations\L05\L05_Main.zip|Scenes/Locations/L05/L05_Main.prp|859786|4|42cbbe7ad6950d50bb1d8381d7e2d7f9e49ac53d0134e46b5852e49d0cdc66b7|zero:4|SMG_SA61 growth 1.7 -> 0
+Scenes\Locations\L05\L05_Main.zip|Scenes/Locations/L05/L05_Main.prp|859791|4|ea2845900b5856c9bf354b1aa9761b5aa6888e5ed61738fe9579ca42bc0f6054|zero:4|SMG_SA61 min cone 3.0 -> 0
+Scenes\Locations\L05\L05_Main.zip|Scenes/Locations/L05/L05_Main.prp|859796|4|5eaa5c1a4fa99cf34af94ccef42ea122dbc921d2498f68c20bf9b4d5150f5083|zero:4|SMG_SA61 max cone 9.0 -> 0
+Scenes\Locations\L05\L05_Main.zip|Scenes/Locations/L05/L05_Main.prp|861166|4|45a6d738a7607576d3fe0862200bc67b10c12d5ed74167b4d5d5a708974c0f32|zero:4|HG_Revolver_Police growth 0.3 -> 0
+Scenes\Locations\L05\L05_Main.zip|Scenes/Locations/L05/L05_Main.prp|861171|4|fca31f1667a6aa1bba12fca4e4ea1becd503379d80da3213af07f6cc5702828d|zero:4|HG_Revolver_Police min cone 5.0 -> 0
+Scenes\Locations\L05\L05_Main.zip|Scenes/Locations/L05/L05_Main.prp|861176|4|d1cdfd55e80b5249a84a882e400ceca275ca5e3aaf1de635adcb7d6d8593a10b|zero:4|HG_Revolver_Police max cone 13.0 -> 0
+Scenes\Locations\L05\L05_Main.zip|Scenes/Locations/L05/L05_Main.prp|862437|4|bbe1d6b54f890c9431839072d39fcb11e98717384223934286b95f5c23a7dfa8|zero:4|SMG_MAC_10 growth 1.8 -> 0
+Scenes\Locations\L05\L05_Main.zip|Scenes/Locations/L05/L05_Main.prp|862442|4|4f4b9b7d8b86633e2824e2f439819357b0cd010ab410ea1a691b12c5f94e91e0|zero:4|SMG_MAC_10 min cone 4.0 -> 0
+Scenes\Locations\L05\L05_Main.zip|Scenes/Locations/L05/L05_Main.prp|862447|4|80c8a717ccd70c8809eb78e6a9591c003e11c721fe0ccaf62fd592abda1a5593|zero:4|SMG_MAC_10 max cone 10.0 -> 0
+Scenes\Locations\L05\L05_Main.zip|Scenes/Locations/L05/L05_Main.prp|863813|4|2f0d6f3d65a7e28c4223e4389106e46f1e9010a2bd724d35f9794cb8a86d7c68|zero:4|Rifle_zastavam85 growth 0.7 -> 0
+Scenes\Locations\L05\L05_Main.zip|Scenes/Locations/L05/L05_Main.prp|863818|4|fedcca07b1ccdacce623cb6d8afdeed0314e8508d763e228871f18d4e0ebb7c4|zero:4|Rifle_zastavam85 min cone 6.0 -> 0
+Scenes\Locations\L05\L05_Main.zip|Scenes/Locations/L05/L05_Main.prp|863823|4|f523ae6cdb082f6b242c14aa86c0925f29e3671f98c7c283ebafedad2cd40838|zero:4|Rifle_zastavam85 max cone 14.0 -> 0
+Scenes\Locations\L05\L05_Main.zip|Scenes/Locations/L05/L05_Main.prp|865189|4|030a1a64b337c633d995221728d15e8b0d086cc0dcf4557205111b089b04464d|zero:4|SMG_Type79 growth 0.8 -> 0
+Scenes\Locations\L05\L05_Main.zip|Scenes/Locations/L05/L05_Main.prp|865194|4|fca31f1667a6aa1bba12fca4e4ea1becd503379d80da3213af07f6cc5702828d|zero:4|SMG_Type79 min cone 5.0 -> 0
+Scenes\Locations\L05\L05_Main.zip|Scenes/Locations/L05/L05_Main.prp|865199|4|d9fc8a51763953481a1808af3156bcb8144c2f925e96dec623c886f6d9d975b2|zero:4|SMG_Type79 max cone 12.0 -> 0
+Scenes\Locations\L05\L05_Main.zip|Scenes/Locations/L05/L05_Main.prp|866565|4|2f0d6f3d65a7e28c4223e4389106e46f1e9010a2bd724d35f9794cb8a86d7c68|zero:4|SMG_Type05 growth 0.7 -> 0
+Scenes\Locations\L05\L05_Main.zip|Scenes/Locations/L05/L05_Main.prp|866570|4|03e3c2420f5066a5fa6e36735ed8cc4f6a251046263e1a6024f009deeee3b952|zero:4|SMG_Type05 min cone 8.0 -> 0
+Scenes\Locations\L05\L05_Main.zip|Scenes/Locations/L05/L05_Main.prp|866575|4|1ad3b99b167daa0cd4b231cd3584ca2f6b81a26323ede5d0ac662402e2835030|zero:4|SMG_Type05 max cone 18.0 -> 0
+Scenes\Locations\L05\L05_Main.zip|Scenes/Locations/L05/L05_Main.prp|867941|4|5d96a77c55b4ac1eea2d77815396c4349292b85e3b07beaca6aff933e7ef8752|zero:4|HG_DesertEagle growth 0.2 -> 0
+Scenes\Locations\L05\L05_Main.zip|Scenes/Locations/L05/L05_Main.prp|867946|4|fedcca07b1ccdacce623cb6d8afdeed0314e8508d763e228871f18d4e0ebb7c4|zero:4|HG_DesertEagle min cone 6.0 -> 0
+Scenes\Locations\L05\L05_Main.zip|Scenes/Locations/L05/L05_Main.prp|867951|4|f523ae6cdb082f6b242c14aa86c0925f29e3671f98c7c283ebafedad2cd40838|zero:4|HG_DesertEagle max cone 14.0 -> 0
+Scenes\Locations\L05\L05_Main.zip|Scenes/Locations/L05/L05_Main.prp|869317|4|d99e58435243d9fef9c88273b8d553b4fba4d0baf8009d29eae74fa99e0d9f57|zero:4|HG_M9Beretta growth 0.5 -> 0
+Scenes\Locations\L05\L05_Main.zip|Scenes/Locations/L05/L05_Main.prp|869322|4|4f4b9b7d8b86633e2824e2f439819357b0cd010ab410ea1a691b12c5f94e91e0|zero:4|HG_M9Beretta min cone 4.0 -> 0
+Scenes\Locations\L05\L05_Main.zip|Scenes/Locations/L05/L05_Main.prp|869327|4|d9fc8a51763953481a1808af3156bcb8144c2f925e96dec623c886f6d9d975b2|zero:4|HG_M9Beretta max cone 12.0 -> 0
+Scenes\Locations\L05\L05_Main.zip|Scenes/Locations/L05/L05_Main.prp|870693|4|2ced0539cd40425329f8cb5c025ba654a4c34ef4be0232c403c0988badd7e4bb|zero:4|HG_M-77B growth 0.65 -> 0
+Scenes\Locations\L05\L05_Main.zip|Scenes/Locations/L05/L05_Main.prp|870698|4|ea2845900b5856c9bf354b1aa9761b5aa6888e5ed61738fe9579ca42bc0f6054|zero:4|HG_M-77B min cone 3.0 -> 0
+Scenes\Locations\L05\L05_Main.zip|Scenes/Locations/L05/L05_Main.prp|870703|4|80c8a717ccd70c8809eb78e6a9591c003e11c721fe0ccaf62fd592abda1a5593|zero:4|HG_M-77B max cone 10.0 -> 0
+Scenes\Locations\L05\L05_Main.zip|Scenes/Locations/L05/L05_Main.prp|872069|4|f022e1a2720eca89aa12f854a0f0e2e2afab609fa3f149af4dd4d7d7a4f02536|zero:4|Rifle_AK74 growth 0.55 -> 0
+Scenes\Locations\L05\L05_Main.zip|Scenes/Locations/L05/L05_Main.prp|872074|4|03e3c2420f5066a5fa6e36735ed8cc4f6a251046263e1a6024f009deeee3b952|zero:4|Rifle_AK74 min cone 8.0 -> 0
+Scenes\Locations\L05\L05_Main.zip|Scenes/Locations/L05/L05_Main.prp|872079|4|1ad3b99b167daa0cd4b231cd3584ca2f6b81a26323ede5d0ac662402e2835030|zero:4|Rifle_AK74 max cone 18.0 -> 0
+Scenes\Locations\L05\L05_Main.zip|Scenes/Locations/L05/L05_Main.prp|873445|4|0b9d79ff0fc4d0a77ef398763bbe45c445501e826219f2b6a1aa709411ab631d|zero:4|Rifle_Type88_S growth 0.05 -> 0
+Scenes\Locations\L05\L05_Main.zip|Scenes/Locations/L05/L05_Main.prp|873450|4|8502957747a29907927566be940a9b39fee0a15dd471ba428eb9eedd15aa80e7|zero:4|Rifle_Type88_S min cone 20.0 -> 0
+Scenes\Locations\L05\L05_Main.zip|Scenes/Locations/L05/L05_Main.prp|873455|4|5d5d32c7cf8e2ca77d9af6bf35a0ba5cd09074ccb4f3871aba6f67420b324a57|zero:4|Rifle_Type88_S max cone 40.0 -> 0
+Scenes\Locations\L06\L06_Main.zip|Scenes/Locations/L06/L06_Main.prp|1074088|4|d99e58435243d9fef9c88273b8d553b4fba4d0baf8009d29eae74fa99e0d9f57|zero:4|HG_M9Beretta growth 0.5 -> 0
+Scenes\Locations\L06\L06_Main.zip|Scenes/Locations/L06/L06_Main.prp|1074093|4|4f4b9b7d8b86633e2824e2f439819357b0cd010ab410ea1a691b12c5f94e91e0|zero:4|HG_M9Beretta min cone 4.0 -> 0
+Scenes\Locations\L06\L06_Main.zip|Scenes/Locations/L06/L06_Main.prp|1074098|4|d9fc8a51763953481a1808af3156bcb8144c2f925e96dec623c886f6d9d975b2|zero:4|HG_M9Beretta max cone 12.0 -> 0
+Scenes\Locations\L06\L06_Main.zip|Scenes/Locations/L06/L06_Main.prp|1078216|4|42cbbe7ad6950d50bb1d8381d7e2d7f9e49ac53d0134e46b5852e49d0cdc66b7|zero:4|SMG_SA61 growth 1.7 -> 0
+Scenes\Locations\L06\L06_Main.zip|Scenes/Locations/L06/L06_Main.prp|1078221|4|ea2845900b5856c9bf354b1aa9761b5aa6888e5ed61738fe9579ca42bc0f6054|zero:4|SMG_SA61 min cone 3.0 -> 0
+Scenes\Locations\L06\L06_Main.zip|Scenes/Locations/L06/L06_Main.prp|1078226|4|5eaa5c1a4fa99cf34af94ccef42ea122dbc921d2498f68c20bf9b4d5150f5083|zero:4|SMG_SA61 max cone 9.0 -> 0
+Scenes\Locations\L06\L06_Main.zip|Scenes/Locations/L06/L06_Main.prp|1079596|4|45a6d738a7607576d3fe0862200bc67b10c12d5ed74167b4d5d5a708974c0f32|zero:4|HG_Revolver_Police growth 0.3 -> 0
+Scenes\Locations\L06\L06_Main.zip|Scenes/Locations/L06/L06_Main.prp|1079601|4|fca31f1667a6aa1bba12fca4e4ea1becd503379d80da3213af07f6cc5702828d|zero:4|HG_Revolver_Police min cone 5.0 -> 0
+Scenes\Locations\L06\L06_Main.zip|Scenes/Locations/L06/L06_Main.prp|1079606|4|d1cdfd55e80b5249a84a882e400ceca275ca5e3aaf1de635adcb7d6d8593a10b|zero:4|HG_Revolver_Police max cone 13.0 -> 0
+Scenes\Locations\L06\L06_Main.zip|Scenes/Locations/L06/L06_Main.prp|1080867|4|bbe1d6b54f890c9431839072d39fcb11e98717384223934286b95f5c23a7dfa8|zero:4|SMG_MAC_10 growth 1.8 -> 0
+Scenes\Locations\L06\L06_Main.zip|Scenes/Locations/L06/L06_Main.prp|1080872|4|4f4b9b7d8b86633e2824e2f439819357b0cd010ab410ea1a691b12c5f94e91e0|zero:4|SMG_MAC_10 min cone 4.0 -> 0
+Scenes\Locations\L06\L06_Main.zip|Scenes/Locations/L06/L06_Main.prp|1080877|4|80c8a717ccd70c8809eb78e6a9591c003e11c721fe0ccaf62fd592abda1a5593|zero:4|SMG_MAC_10 max cone 10.0 -> 0
+Scenes\Locations\L06\L06_Main.zip|Scenes/Locations/L06/L06_Main.prp|1082243|4|2f0d6f3d65a7e28c4223e4389106e46f1e9010a2bd724d35f9794cb8a86d7c68|zero:4|Rifle_zastavam85 growth 0.7 -> 0
+Scenes\Locations\L06\L06_Main.zip|Scenes/Locations/L06/L06_Main.prp|1082248|4|fedcca07b1ccdacce623cb6d8afdeed0314e8508d763e228871f18d4e0ebb7c4|zero:4|Rifle_zastavam85 min cone 6.0 -> 0
+Scenes\Locations\L06\L06_Main.zip|Scenes/Locations/L06/L06_Main.prp|1082253|4|f523ae6cdb082f6b242c14aa86c0925f29e3671f98c7c283ebafedad2cd40838|zero:4|Rifle_zastavam85 max cone 14.0 -> 0
+Scenes\Locations\L06\L06_Main.zip|Scenes/Locations/L06/L06_Main.prp|1083619|4|030a1a64b337c633d995221728d15e8b0d086cc0dcf4557205111b089b04464d|zero:4|SMG_Type79 growth 0.8 -> 0
+Scenes\Locations\L06\L06_Main.zip|Scenes/Locations/L06/L06_Main.prp|1083624|4|fca31f1667a6aa1bba12fca4e4ea1becd503379d80da3213af07f6cc5702828d|zero:4|SMG_Type79 min cone 5.0 -> 0
+Scenes\Locations\L06\L06_Main.zip|Scenes/Locations/L06/L06_Main.prp|1083629|4|d9fc8a51763953481a1808af3156bcb8144c2f925e96dec623c886f6d9d975b2|zero:4|SMG_Type79 max cone 12.0 -> 0
+Scenes\Locations\L06\L06_Main.zip|Scenes/Locations/L06/L06_Main.prp|1084995|4|2f0d6f3d65a7e28c4223e4389106e46f1e9010a2bd724d35f9794cb8a86d7c68|zero:4|SMG_Type05 growth 0.7 -> 0
+Scenes\Locations\L06\L06_Main.zip|Scenes/Locations/L06/L06_Main.prp|1085000|4|03e3c2420f5066a5fa6e36735ed8cc4f6a251046263e1a6024f009deeee3b952|zero:4|SMG_Type05 min cone 8.0 -> 0
+Scenes\Locations\L06\L06_Main.zip|Scenes/Locations/L06/L06_Main.prp|1085005|4|1ad3b99b167daa0cd4b231cd3584ca2f6b81a26323ede5d0ac662402e2835030|zero:4|SMG_Type05 max cone 18.0 -> 0
+Scenes\Locations\L06\L06_Main.zip|Scenes/Locations/L06/L06_Main.prp|1086371|4|5d96a77c55b4ac1eea2d77815396c4349292b85e3b07beaca6aff933e7ef8752|zero:4|HG_DesertEagle growth 0.2 -> 0
+Scenes\Locations\L06\L06_Main.zip|Scenes/Locations/L06/L06_Main.prp|1086376|4|fedcca07b1ccdacce623cb6d8afdeed0314e8508d763e228871f18d4e0ebb7c4|zero:4|HG_DesertEagle min cone 6.0 -> 0
+Scenes\Locations\L06\L06_Main.zip|Scenes/Locations/L06/L06_Main.prp|1086381|4|f523ae6cdb082f6b242c14aa86c0925f29e3671f98c7c283ebafedad2cd40838|zero:4|HG_DesertEagle max cone 14.0 -> 0
+Scenes\Locations\L06\L06_Main.zip|Scenes/Locations/L06/L06_Main.prp|1087747|4|2ced0539cd40425329f8cb5c025ba654a4c34ef4be0232c403c0988badd7e4bb|zero:4|HG_M-77B growth 0.65 -> 0
+Scenes\Locations\L06\L06_Main.zip|Scenes/Locations/L06/L06_Main.prp|1087752|4|ea2845900b5856c9bf354b1aa9761b5aa6888e5ed61738fe9579ca42bc0f6054|zero:4|HG_M-77B min cone 3.0 -> 0
+Scenes\Locations\L06\L06_Main.zip|Scenes/Locations/L06/L06_Main.prp|1087757|4|80c8a717ccd70c8809eb78e6a9591c003e11c721fe0ccaf62fd592abda1a5593|zero:4|HG_M-77B max cone 10.0 -> 0
+Scenes\Locations\L06\L06_Main.zip|Scenes/Locations/L06/L06_Main.prp|1089123|4|c1fe02afdb071158fc0a6fbae7297ea436048f2942b13332de3985be052e24a1|zero:4|Rifle_Type88 growth 0.35 -> 0
+Scenes\Locations\L06\L06_Main.zip|Scenes/Locations/L06/L06_Main.prp|1089128|4|8502957747a29907927566be940a9b39fee0a15dd471ba428eb9eedd15aa80e7|zero:4|Rifle_Type88 min cone 20.0 -> 0
+Scenes\Locations\L06\L06_Main.zip|Scenes/Locations/L06/L06_Main.prp|1089133|4|5d5d32c7cf8e2ca77d9af6bf35a0ba5cd09074ccb4f3871aba6f67420b324a57|zero:4|Rifle_Type88 max cone 40.0 -> 0
+Scenes\Locations\L07\L07_Main.zip|Scenes/Locations/L07/L07_Main.prp|2522684|4|d99e58435243d9fef9c88273b8d553b4fba4d0baf8009d29eae74fa99e0d9f57|zero:4|HG_M9Beretta growth 0.5 -> 0
+Scenes\Locations\L07\L07_Main.zip|Scenes/Locations/L07/L07_Main.prp|2522689|4|4f4b9b7d8b86633e2824e2f439819357b0cd010ab410ea1a691b12c5f94e91e0|zero:4|HG_M9Beretta min cone 4.0 -> 0
+Scenes\Locations\L07\L07_Main.zip|Scenes/Locations/L07/L07_Main.prp|2522694|4|d9fc8a51763953481a1808af3156bcb8144c2f925e96dec623c886f6d9d975b2|zero:4|HG_M9Beretta max cone 12.0 -> 0
+Scenes\Locations\L07\L07_Main.zip|Scenes/Locations/L07/L07_Main.prp|2524060|4|e0fb2d87992a9fc79e7729163ad2aea5efbf14806711292c8c46e873bac1a253|zero:4|Rifle_Type95_C growth 0.4 -> 0
+Scenes\Locations\L07\L07_Main.zip|Scenes/Locations/L07/L07_Main.prp|2524065|4|80c8a717ccd70c8809eb78e6a9591c003e11c721fe0ccaf62fd592abda1a5593|zero:4|Rifle_Type95_C min cone 10.0 -> 0
+Scenes\Locations\L07\L07_Main.zip|Scenes/Locations/L07/L07_Main.prp|2524070|4|8502957747a29907927566be940a9b39fee0a15dd471ba428eb9eedd15aa80e7|zero:4|Rifle_Type95_C max cone 20.0 -> 0
+Scenes\Locations\L07\L07_Main.zip|Scenes/Locations/L07/L07_Main.prp|2529564|4|42cbbe7ad6950d50bb1d8381d7e2d7f9e49ac53d0134e46b5852e49d0cdc66b7|zero:4|SMG_SA61 growth 1.7 -> 0
+Scenes\Locations\L07\L07_Main.zip|Scenes/Locations/L07/L07_Main.prp|2529569|4|ea2845900b5856c9bf354b1aa9761b5aa6888e5ed61738fe9579ca42bc0f6054|zero:4|SMG_SA61 min cone 3.0 -> 0
+Scenes\Locations\L07\L07_Main.zip|Scenes/Locations/L07/L07_Main.prp|2529574|4|5eaa5c1a4fa99cf34af94ccef42ea122dbc921d2498f68c20bf9b4d5150f5083|zero:4|SMG_SA61 max cone 9.0 -> 0
+Scenes\Locations\L07\L07_Main.zip|Scenes/Locations/L07/L07_Main.prp|2530944|4|45a6d738a7607576d3fe0862200bc67b10c12d5ed74167b4d5d5a708974c0f32|zero:4|HG_Revolver_Police growth 0.3 -> 0
+Scenes\Locations\L07\L07_Main.zip|Scenes/Locations/L07/L07_Main.prp|2530949|4|fca31f1667a6aa1bba12fca4e4ea1becd503379d80da3213af07f6cc5702828d|zero:4|HG_Revolver_Police min cone 5.0 -> 0
+Scenes\Locations\L07\L07_Main.zip|Scenes/Locations/L07/L07_Main.prp|2530954|4|d1cdfd55e80b5249a84a882e400ceca275ca5e3aaf1de635adcb7d6d8593a10b|zero:4|HG_Revolver_Police max cone 13.0 -> 0
+Scenes\Locations\L07\L07_Main.zip|Scenes/Locations/L07/L07_Main.prp|2532215|4|bbe1d6b54f890c9431839072d39fcb11e98717384223934286b95f5c23a7dfa8|zero:4|SMG_MAC_10 growth 1.8 -> 0
+Scenes\Locations\L07\L07_Main.zip|Scenes/Locations/L07/L07_Main.prp|2532220|4|4f4b9b7d8b86633e2824e2f439819357b0cd010ab410ea1a691b12c5f94e91e0|zero:4|SMG_MAC_10 min cone 4.0 -> 0
+Scenes\Locations\L07\L07_Main.zip|Scenes/Locations/L07/L07_Main.prp|2532225|4|80c8a717ccd70c8809eb78e6a9591c003e11c721fe0ccaf62fd592abda1a5593|zero:4|SMG_MAC_10 max cone 10.0 -> 0
+Scenes\Locations\L07\L07_Main.zip|Scenes/Locations/L07/L07_Main.prp|2533591|4|2f0d6f3d65a7e28c4223e4389106e46f1e9010a2bd724d35f9794cb8a86d7c68|zero:4|Rifle_zastavam85 growth 0.7 -> 0
+Scenes\Locations\L07\L07_Main.zip|Scenes/Locations/L07/L07_Main.prp|2533596|4|fedcca07b1ccdacce623cb6d8afdeed0314e8508d763e228871f18d4e0ebb7c4|zero:4|Rifle_zastavam85 min cone 6.0 -> 0
+Scenes\Locations\L07\L07_Main.zip|Scenes/Locations/L07/L07_Main.prp|2533601|4|f523ae6cdb082f6b242c14aa86c0925f29e3671f98c7c283ebafedad2cd40838|zero:4|Rifle_zastavam85 max cone 14.0 -> 0
+Scenes\Locations\L07\L07_Main.zip|Scenes/Locations/L07/L07_Main.prp|2534967|4|030a1a64b337c633d995221728d15e8b0d086cc0dcf4557205111b089b04464d|zero:4|SMG_Type79 growth 0.8 -> 0
+Scenes\Locations\L07\L07_Main.zip|Scenes/Locations/L07/L07_Main.prp|2534972|4|fca31f1667a6aa1bba12fca4e4ea1becd503379d80da3213af07f6cc5702828d|zero:4|SMG_Type79 min cone 5.0 -> 0
+Scenes\Locations\L07\L07_Main.zip|Scenes/Locations/L07/L07_Main.prp|2534977|4|d9fc8a51763953481a1808af3156bcb8144c2f925e96dec623c886f6d9d975b2|zero:4|SMG_Type79 max cone 12.0 -> 0
+Scenes\Locations\L07\L07_Main.zip|Scenes/Locations/L07/L07_Main.prp|2536343|4|2f0d6f3d65a7e28c4223e4389106e46f1e9010a2bd724d35f9794cb8a86d7c68|zero:4|SMG_Type05 growth 0.7 -> 0
+Scenes\Locations\L07\L07_Main.zip|Scenes/Locations/L07/L07_Main.prp|2536348|4|03e3c2420f5066a5fa6e36735ed8cc4f6a251046263e1a6024f009deeee3b952|zero:4|SMG_Type05 min cone 8.0 -> 0
+Scenes\Locations\L07\L07_Main.zip|Scenes/Locations/L07/L07_Main.prp|2536353|4|1ad3b99b167daa0cd4b231cd3584ca2f6b81a26323ede5d0ac662402e2835030|zero:4|SMG_Type05 max cone 18.0 -> 0
+Scenes\Locations\L07\L07_Main.zip|Scenes/Locations/L07/L07_Main.prp|2537719|4|2f0d6f3d65a7e28c4223e4389106e46f1e9010a2bd724d35f9794cb8a86d7c68|zero:4|SMG_Type05 growth 0.7 -> 0
+Scenes\Locations\L07\L07_Main.zip|Scenes/Locations/L07/L07_Main.prp|2537724|4|03e3c2420f5066a5fa6e36735ed8cc4f6a251046263e1a6024f009deeee3b952|zero:4|SMG_Type05 min cone 8.0 -> 0
+Scenes\Locations\L07\L07_Main.zip|Scenes/Locations/L07/L07_Main.prp|2537729|4|1ad3b99b167daa0cd4b231cd3584ca2f6b81a26323ede5d0ac662402e2835030|zero:4|SMG_Type05 max cone 18.0 -> 0
+Scenes\Locations\L07\L07_Main.zip|Scenes/Locations/L07/L07_Main.prp|2539095|4|5d96a77c55b4ac1eea2d77815396c4349292b85e3b07beaca6aff933e7ef8752|zero:4|HG_DesertEagle growth 0.2 -> 0
+Scenes\Locations\L07\L07_Main.zip|Scenes/Locations/L07/L07_Main.prp|2539100|4|fedcca07b1ccdacce623cb6d8afdeed0314e8508d763e228871f18d4e0ebb7c4|zero:4|HG_DesertEagle min cone 6.0 -> 0
+Scenes\Locations\L07\L07_Main.zip|Scenes/Locations/L07/L07_Main.prp|2539105|4|f523ae6cdb082f6b242c14aa86c0925f29e3671f98c7c283ebafedad2cd40838|zero:4|HG_DesertEagle max cone 14.0 -> 0
+Scenes\Locations\L07\L07_Main.zip|Scenes/Locations/L07/L07_Main.prp|2540471|4|d99e58435243d9fef9c88273b8d553b4fba4d0baf8009d29eae74fa99e0d9f57|zero:4|HG_M9Beretta growth 0.5 -> 0
+Scenes\Locations\L07\L07_Main.zip|Scenes/Locations/L07/L07_Main.prp|2540476|4|4f4b9b7d8b86633e2824e2f439819357b0cd010ab410ea1a691b12c5f94e91e0|zero:4|HG_M9Beretta min cone 4.0 -> 0
+Scenes\Locations\L07\L07_Main.zip|Scenes/Locations/L07/L07_Main.prp|2540481|4|d9fc8a51763953481a1808af3156bcb8144c2f925e96dec623c886f6d9d975b2|zero:4|HG_M9Beretta max cone 12.0 -> 0
+Scenes\Locations\L07\L07_Main.zip|Scenes/Locations/L07/L07_Main.prp|2541847|4|2ced0539cd40425329f8cb5c025ba654a4c34ef4be0232c403c0988badd7e4bb|zero:4|HG_M-77B growth 0.65 -> 0
+Scenes\Locations\L07\L07_Main.zip|Scenes/Locations/L07/L07_Main.prp|2541852|4|ea2845900b5856c9bf354b1aa9761b5aa6888e5ed61738fe9579ca42bc0f6054|zero:4|HG_M-77B min cone 3.0 -> 0
+Scenes\Locations\L07\L07_Main.zip|Scenes/Locations/L07/L07_Main.prp|2541857|4|80c8a717ccd70c8809eb78e6a9591c003e11c721fe0ccaf62fd592abda1a5593|zero:4|HG_M-77B max cone 10.0 -> 0
+Scenes\Locations\L07\L07_Main.zip|Scenes/Locations/L07/L07_Main.prp|2543223|4|f022e1a2720eca89aa12f854a0f0e2e2afab609fa3f149af4dd4d7d7a4f02536|zero:4|Rifle_AK74 growth 0.55 -> 0
+Scenes\Locations\L07\L07_Main.zip|Scenes/Locations/L07/L07_Main.prp|2543228|4|03e3c2420f5066a5fa6e36735ed8cc4f6a251046263e1a6024f009deeee3b952|zero:4|Rifle_AK74 min cone 8.0 -> 0
+Scenes\Locations\L07\L07_Main.zip|Scenes/Locations/L07/L07_Main.prp|2543233|4|1ad3b99b167daa0cd4b231cd3584ca2f6b81a26323ede5d0ac662402e2835030|zero:4|Rifle_AK74 max cone 18.0 -> 0
+Scenes\Locations\L07\L07_Main.zip|Scenes/Locations/L07/L07_Main.prp|2544599|4|c1fe02afdb071158fc0a6fbae7297ea436048f2942b13332de3985be052e24a1|zero:4|Rifle_Type88 growth 0.35 -> 0
+Scenes\Locations\L07\L07_Main.zip|Scenes/Locations/L07/L07_Main.prp|2544604|4|8502957747a29907927566be940a9b39fee0a15dd471ba428eb9eedd15aa80e7|zero:4|Rifle_Type88 min cone 20.0 -> 0
+Scenes\Locations\L07\L07_Main.zip|Scenes/Locations/L07/L07_Main.prp|2544609|4|5d5d32c7cf8e2ca77d9af6bf35a0ba5cd09074ccb4f3871aba6f67420b324a57|zero:4|Rifle_Type88 max cone 40.0 -> 0
+Scenes\Locations\L07\L07_Main.zip|Scenes/Locations/L07/L07_Main.prp|2545975|4|0b9d79ff0fc4d0a77ef398763bbe45c445501e826219f2b6a1aa709411ab631d|zero:4|Rifle_Type88_S growth 0.05 -> 0
+Scenes\Locations\L07\L07_Main.zip|Scenes/Locations/L07/L07_Main.prp|2545980|4|8502957747a29907927566be940a9b39fee0a15dd471ba428eb9eedd15aa80e7|zero:4|Rifle_Type88_S min cone 20.0 -> 0
+Scenes\Locations\L07\L07_Main.zip|Scenes/Locations/L07/L07_Main.prp|2545985|4|5d5d32c7cf8e2ca77d9af6bf35a0ba5cd09074ccb4f3871aba6f67420b324a57|zero:4|Rifle_Type88_S max cone 40.0 -> 0
+Scenes\Locations\L08\L08_Main.zip|Scenes/Locations/L08/L08_Main.prp|964549|4|d99e58435243d9fef9c88273b8d553b4fba4d0baf8009d29eae74fa99e0d9f57|zero:4|HG_M9Beretta growth 0.5 -> 0
+Scenes\Locations\L08\L08_Main.zip|Scenes/Locations/L08/L08_Main.prp|964554|4|4f4b9b7d8b86633e2824e2f439819357b0cd010ab410ea1a691b12c5f94e91e0|zero:4|HG_M9Beretta min cone 4.0 -> 0
+Scenes\Locations\L08\L08_Main.zip|Scenes/Locations/L08/L08_Main.prp|964559|4|d9fc8a51763953481a1808af3156bcb8144c2f925e96dec623c886f6d9d975b2|zero:4|HG_M9Beretta max cone 12.0 -> 0
+Scenes\Locations\L08\L08_Main.zip|Scenes/Locations/L08/L08_Main.prp|965925|4|e0fb2d87992a9fc79e7729163ad2aea5efbf14806711292c8c46e873bac1a253|zero:4|Rifle_Type95_C growth 0.4 -> 0
+Scenes\Locations\L08\L08_Main.zip|Scenes/Locations/L08/L08_Main.prp|965930|4|80c8a717ccd70c8809eb78e6a9591c003e11c721fe0ccaf62fd592abda1a5593|zero:4|Rifle_Type95_C min cone 10.0 -> 0
+Scenes\Locations\L08\L08_Main.zip|Scenes/Locations/L08/L08_Main.prp|965935|4|8502957747a29907927566be940a9b39fee0a15dd471ba428eb9eedd15aa80e7|zero:4|Rifle_Type95_C max cone 20.0 -> 0
+Scenes\Locations\L08\L08_Main.zip|Scenes/Locations/L08/L08_Main.prp|967301|4|2f0d6f3d65a7e28c4223e4389106e46f1e9010a2bd724d35f9794cb8a86d7c68|zero:4|MG_GP_Type88 growth 0.7 -> 0
+Scenes\Locations\L08\L08_Main.zip|Scenes/Locations/L08/L08_Main.prp|967306|4|8502957747a29907927566be940a9b39fee0a15dd471ba428eb9eedd15aa80e7|zero:4|MG_GP_Type88 min cone 20.0 -> 0
+Scenes\Locations\L08\L08_Main.zip|Scenes/Locations/L08/L08_Main.prp|967311|4|409303c5035263c102682239f8d654e7e194daae6235aff347c036576a261d96|zero:4|MG_GP_Type88 max cone 30.0 -> 0
+Scenes\Locations\L08\L08_Main.zip|Scenes/Locations/L08/L08_Main.prp|972790|4|42cbbe7ad6950d50bb1d8381d7e2d7f9e49ac53d0134e46b5852e49d0cdc66b7|zero:4|SMG_SA61 growth 1.7 -> 0
+Scenes\Locations\L08\L08_Main.zip|Scenes/Locations/L08/L08_Main.prp|972795|4|ea2845900b5856c9bf354b1aa9761b5aa6888e5ed61738fe9579ca42bc0f6054|zero:4|SMG_SA61 min cone 3.0 -> 0
+Scenes\Locations\L08\L08_Main.zip|Scenes/Locations/L08/L08_Main.prp|972800|4|5eaa5c1a4fa99cf34af94ccef42ea122dbc921d2498f68c20bf9b4d5150f5083|zero:4|SMG_SA61 max cone 9.0 -> 0
+Scenes\Locations\L08\L08_Main.zip|Scenes/Locations/L08/L08_Main.prp|974170|4|45a6d738a7607576d3fe0862200bc67b10c12d5ed74167b4d5d5a708974c0f32|zero:4|HG_Revolver_Police growth 0.3 -> 0
+Scenes\Locations\L08\L08_Main.zip|Scenes/Locations/L08/L08_Main.prp|974175|4|fca31f1667a6aa1bba12fca4e4ea1becd503379d80da3213af07f6cc5702828d|zero:4|HG_Revolver_Police min cone 5.0 -> 0
+Scenes\Locations\L08\L08_Main.zip|Scenes/Locations/L08/L08_Main.prp|974180|4|d1cdfd55e80b5249a84a882e400ceca275ca5e3aaf1de635adcb7d6d8593a10b|zero:4|HG_Revolver_Police max cone 13.0 -> 0
+Scenes\Locations\L08\L08_Main.zip|Scenes/Locations/L08/L08_Main.prp|975441|4|bbe1d6b54f890c9431839072d39fcb11e98717384223934286b95f5c23a7dfa8|zero:4|SMG_MAC_10 growth 1.8 -> 0
+Scenes\Locations\L08\L08_Main.zip|Scenes/Locations/L08/L08_Main.prp|975446|4|4f4b9b7d8b86633e2824e2f439819357b0cd010ab410ea1a691b12c5f94e91e0|zero:4|SMG_MAC_10 min cone 4.0 -> 0
+Scenes\Locations\L08\L08_Main.zip|Scenes/Locations/L08/L08_Main.prp|975451|4|80c8a717ccd70c8809eb78e6a9591c003e11c721fe0ccaf62fd592abda1a5593|zero:4|SMG_MAC_10 max cone 10.0 -> 0
+Scenes\Locations\L08\L08_Main.zip|Scenes/Locations/L08/L08_Main.prp|976817|4|2f0d6f3d65a7e28c4223e4389106e46f1e9010a2bd724d35f9794cb8a86d7c68|zero:4|Rifle_zastavam85 growth 0.7 -> 0
+Scenes\Locations\L08\L08_Main.zip|Scenes/Locations/L08/L08_Main.prp|976822|4|fedcca07b1ccdacce623cb6d8afdeed0314e8508d763e228871f18d4e0ebb7c4|zero:4|Rifle_zastavam85 min cone 6.0 -> 0
+Scenes\Locations\L08\L08_Main.zip|Scenes/Locations/L08/L08_Main.prp|976827|4|f523ae6cdb082f6b242c14aa86c0925f29e3671f98c7c283ebafedad2cd40838|zero:4|Rifle_zastavam85 max cone 14.0 -> 0
+Scenes\Locations\L08\L08_Main.zip|Scenes/Locations/L08/L08_Main.prp|978193|4|030a1a64b337c633d995221728d15e8b0d086cc0dcf4557205111b089b04464d|zero:4|SMG_Type79 growth 0.8 -> 0
+Scenes\Locations\L08\L08_Main.zip|Scenes/Locations/L08/L08_Main.prp|978198|4|fca31f1667a6aa1bba12fca4e4ea1becd503379d80da3213af07f6cc5702828d|zero:4|SMG_Type79 min cone 5.0 -> 0
+Scenes\Locations\L08\L08_Main.zip|Scenes/Locations/L08/L08_Main.prp|978203|4|d9fc8a51763953481a1808af3156bcb8144c2f925e96dec623c886f6d9d975b2|zero:4|SMG_Type79 max cone 12.0 -> 0
+Scenes\Locations\L08\L08_Main.zip|Scenes/Locations/L08/L08_Main.prp|979569|4|2f0d6f3d65a7e28c4223e4389106e46f1e9010a2bd724d35f9794cb8a86d7c68|zero:4|SMG_Type05 growth 0.7 -> 0
+Scenes\Locations\L08\L08_Main.zip|Scenes/Locations/L08/L08_Main.prp|979574|4|03e3c2420f5066a5fa6e36735ed8cc4f6a251046263e1a6024f009deeee3b952|zero:4|SMG_Type05 min cone 8.0 -> 0
+Scenes\Locations\L08\L08_Main.zip|Scenes/Locations/L08/L08_Main.prp|979579|4|1ad3b99b167daa0cd4b231cd3584ca2f6b81a26323ede5d0ac662402e2835030|zero:4|SMG_Type05 max cone 18.0 -> 0
+Scenes\Locations\L08\L08_Main.zip|Scenes/Locations/L08/L08_Main.prp|980945|4|2f0d6f3d65a7e28c4223e4389106e46f1e9010a2bd724d35f9794cb8a86d7c68|zero:4|SMG_Type05 growth 0.7 -> 0
+Scenes\Locations\L08\L08_Main.zip|Scenes/Locations/L08/L08_Main.prp|980950|4|03e3c2420f5066a5fa6e36735ed8cc4f6a251046263e1a6024f009deeee3b952|zero:4|SMG_Type05 min cone 8.0 -> 0
+Scenes\Locations\L08\L08_Main.zip|Scenes/Locations/L08/L08_Main.prp|980955|4|1ad3b99b167daa0cd4b231cd3584ca2f6b81a26323ede5d0ac662402e2835030|zero:4|SMG_Type05 max cone 18.0 -> 0
+Scenes\Locations\L08\L08_Main.zip|Scenes/Locations/L08/L08_Main.prp|982321|4|5d96a77c55b4ac1eea2d77815396c4349292b85e3b07beaca6aff933e7ef8752|zero:4|HG_DesertEagle growth 0.2 -> 0
+Scenes\Locations\L08\L08_Main.zip|Scenes/Locations/L08/L08_Main.prp|982326|4|fedcca07b1ccdacce623cb6d8afdeed0314e8508d763e228871f18d4e0ebb7c4|zero:4|HG_DesertEagle min cone 6.0 -> 0
+Scenes\Locations\L08\L08_Main.zip|Scenes/Locations/L08/L08_Main.prp|982331|4|f523ae6cdb082f6b242c14aa86c0925f29e3671f98c7c283ebafedad2cd40838|zero:4|HG_DesertEagle max cone 14.0 -> 0
+Scenes\Locations\L08\L08_Main.zip|Scenes/Locations/L08/L08_Main.prp|983697|4|d99e58435243d9fef9c88273b8d553b4fba4d0baf8009d29eae74fa99e0d9f57|zero:4|HG_M9Beretta growth 0.5 -> 0
+Scenes\Locations\L08\L08_Main.zip|Scenes/Locations/L08/L08_Main.prp|983702|4|4f4b9b7d8b86633e2824e2f439819357b0cd010ab410ea1a691b12c5f94e91e0|zero:4|HG_M9Beretta min cone 4.0 -> 0
+Scenes\Locations\L08\L08_Main.zip|Scenes/Locations/L08/L08_Main.prp|983707|4|d9fc8a51763953481a1808af3156bcb8144c2f925e96dec623c886f6d9d975b2|zero:4|HG_M9Beretta max cone 12.0 -> 0
+Scenes\Locations\L08\L08_Main.zip|Scenes/Locations/L08/L08_Main.prp|985073|4|2ced0539cd40425329f8cb5c025ba654a4c34ef4be0232c403c0988badd7e4bb|zero:4|HG_M-77B growth 0.65 -> 0
+Scenes\Locations\L08\L08_Main.zip|Scenes/Locations/L08/L08_Main.prp|985078|4|ea2845900b5856c9bf354b1aa9761b5aa6888e5ed61738fe9579ca42bc0f6054|zero:4|HG_M-77B min cone 3.0 -> 0
+Scenes\Locations\L08\L08_Main.zip|Scenes/Locations/L08/L08_Main.prp|985083|4|80c8a717ccd70c8809eb78e6a9591c003e11c721fe0ccaf62fd592abda1a5593|zero:4|HG_M-77B max cone 10.0 -> 0
+Scenes\Locations\L08\L08_Main.zip|Scenes/Locations/L08/L08_Main.prp|986449|4|f022e1a2720eca89aa12f854a0f0e2e2afab609fa3f149af4dd4d7d7a4f02536|zero:4|Rifle_AK74 growth 0.55 -> 0
+Scenes\Locations\L08\L08_Main.zip|Scenes/Locations/L08/L08_Main.prp|986454|4|03e3c2420f5066a5fa6e36735ed8cc4f6a251046263e1a6024f009deeee3b952|zero:4|Rifle_AK74 min cone 8.0 -> 0
+Scenes\Locations\L08\L08_Main.zip|Scenes/Locations/L08/L08_Main.prp|986459|4|1ad3b99b167daa0cd4b231cd3584ca2f6b81a26323ede5d0ac662402e2835030|zero:4|Rifle_AK74 max cone 18.0 -> 0
+Scenes\Locations\L08\L08_Main.zip|Scenes/Locations/L08/L08_Main.prp|987825|4|c1fe02afdb071158fc0a6fbae7297ea436048f2942b13332de3985be052e24a1|zero:4|Rifle_Type88 growth 0.35 -> 0
+Scenes\Locations\L08\L08_Main.zip|Scenes/Locations/L08/L08_Main.prp|987830|4|8502957747a29907927566be940a9b39fee0a15dd471ba428eb9eedd15aa80e7|zero:4|Rifle_Type88 min cone 20.0 -> 0
+Scenes\Locations\L08\L08_Main.zip|Scenes/Locations/L08/L08_Main.prp|987835|4|5d5d32c7cf8e2ca77d9af6bf35a0ba5cd09074ccb4f3871aba6f67420b324a57|zero:4|Rifle_Type88 max cone 40.0 -> 0
+Scenes\Locations\L08\L08_Main.zip|Scenes/Locations/L08/L08_Main.prp|989201|4|0b9d79ff0fc4d0a77ef398763bbe45c445501e826219f2b6a1aa709411ab631d|zero:4|Rifle_Type88_S growth 0.05 -> 0
+Scenes\Locations\L08\L08_Main.zip|Scenes/Locations/L08/L08_Main.prp|989206|4|8502957747a29907927566be940a9b39fee0a15dd471ba428eb9eedd15aa80e7|zero:4|Rifle_Type88_S min cone 20.0 -> 0
+Scenes\Locations\L08\L08_Main.zip|Scenes/Locations/L08/L08_Main.prp|989211|4|5d5d32c7cf8e2ca77d9af6bf35a0ba5cd09074ccb4f3871aba6f67420b324a57|zero:4|Rifle_Type88_S max cone 40.0 -> 0
+Scenes\Locations\L09\L09_Main.zip|Scenes/Locations/L09/L09_Main.prp|1344948|4|d99e58435243d9fef9c88273b8d553b4fba4d0baf8009d29eae74fa99e0d9f57|zero:4|HG_M9Beretta growth 0.5 -> 0
+Scenes\Locations\L09\L09_Main.zip|Scenes/Locations/L09/L09_Main.prp|1344953|4|4f4b9b7d8b86633e2824e2f439819357b0cd010ab410ea1a691b12c5f94e91e0|zero:4|HG_M9Beretta min cone 4.0 -> 0
+Scenes\Locations\L09\L09_Main.zip|Scenes/Locations/L09/L09_Main.prp|1344958|4|d9fc8a51763953481a1808af3156bcb8144c2f925e96dec623c886f6d9d975b2|zero:4|HG_M9Beretta max cone 12.0 -> 0
+Scenes\Locations\L09\L09_Main.zip|Scenes/Locations/L09/L09_Main.prp|1351778|4|030a1a64b337c633d995221728d15e8b0d086cc0dcf4557205111b089b04464d|zero:4|Mg_Minimi_SPW growth 0.8 -> 0
+Scenes\Locations\L09\L09_Main.zip|Scenes/Locations/L09/L09_Main.prp|1351783|4|8502957747a29907927566be940a9b39fee0a15dd471ba428eb9eedd15aa80e7|zero:4|Mg_Minimi_SPW min cone 20.0 -> 0
+Scenes\Locations\L09\L09_Main.zip|Scenes/Locations/L09/L09_Main.prp|1351788|4|409303c5035263c102682239f8d654e7e194daae6235aff347c036576a261d96|zero:4|Mg_Minimi_SPW max cone 30.0 -> 0
+Scenes\Locations\L09\L09_Main.zip|Scenes/Locations/L09/L09_Main.prp|1353139|4|c1fe02afdb071158fc0a6fbae7297ea436048f2942b13332de3985be052e24a1|zero:4|Rifle_Type88 growth 0.35 -> 0
+Scenes\Locations\L09\L09_Main.zip|Scenes/Locations/L09/L09_Main.prp|1353144|4|8502957747a29907927566be940a9b39fee0a15dd471ba428eb9eedd15aa80e7|zero:4|Rifle_Type88 min cone 20.0 -> 0
+Scenes\Locations\L09\L09_Main.zip|Scenes/Locations/L09/L09_Main.prp|1353149|4|5d5d32c7cf8e2ca77d9af6bf35a0ba5cd09074ccb4f3871aba6f67420b324a57|zero:4|Rifle_Type88 max cone 40.0 -> 0
+Scenes\Locations\L10\L10_Main.zip|Scenes/Locations/L10/L10_Main.prp|1860287|4|d99e58435243d9fef9c88273b8d553b4fba4d0baf8009d29eae74fa99e0d9f57|zero:4|HG_M9Beretta growth 0.5 -> 0
+Scenes\Locations\L10\L10_Main.zip|Scenes/Locations/L10/L10_Main.prp|1860292|4|4f4b9b7d8b86633e2824e2f439819357b0cd010ab410ea1a691b12c5f94e91e0|zero:4|HG_M9Beretta min cone 4.0 -> 0
+Scenes\Locations\L10\L10_Main.zip|Scenes/Locations/L10/L10_Main.prp|1860297|4|d9fc8a51763953481a1808af3156bcb8144c2f925e96dec623c886f6d9d975b2|zero:4|HG_M9Beretta max cone 12.0 -> 0
+Scenes\Locations\L10\L10_Main.zip|Scenes/Locations/L10/L10_Main.prp|1861663|4|e0fb2d87992a9fc79e7729163ad2aea5efbf14806711292c8c46e873bac1a253|zero:4|Rifle_Type95_C growth 0.4 -> 0
+Scenes\Locations\L10\L10_Main.zip|Scenes/Locations/L10/L10_Main.prp|1861668|4|80c8a717ccd70c8809eb78e6a9591c003e11c721fe0ccaf62fd592abda1a5593|zero:4|Rifle_Type95_C min cone 10.0 -> 0
+Scenes\Locations\L10\L10_Main.zip|Scenes/Locations/L10/L10_Main.prp|1861673|4|8502957747a29907927566be940a9b39fee0a15dd471ba428eb9eedd15aa80e7|zero:4|Rifle_Type95_C max cone 20.0 -> 0
+Scenes\Locations\L10\L10_Main.zip|Scenes/Locations/L10/L10_Main.prp|1864395|4|2f0d6f3d65a7e28c4223e4389106e46f1e9010a2bd724d35f9794cb8a86d7c68|zero:4|MG_GP_Type88 growth 0.7 -> 0
+Scenes\Locations\L10\L10_Main.zip|Scenes/Locations/L10/L10_Main.prp|1864400|4|8502957747a29907927566be940a9b39fee0a15dd471ba428eb9eedd15aa80e7|zero:4|MG_GP_Type88 min cone 20.0 -> 0
+Scenes\Locations\L10\L10_Main.zip|Scenes/Locations/L10/L10_Main.prp|1864405|4|409303c5035263c102682239f8d654e7e194daae6235aff347c036576a261d96|zero:4|MG_GP_Type88 max cone 30.0 -> 0
+Scenes\Locations\L10\L10_Main.zip|Scenes/Locations/L10/L10_Main.prp|1867132|4|2f0d6f3d65a7e28c4223e4389106e46f1e9010a2bd724d35f9794cb8a86d7c68|zero:4|SMG_Type05 growth 0.7 -> 0
+Scenes\Locations\L10\L10_Main.zip|Scenes/Locations/L10/L10_Main.prp|1867137|4|03e3c2420f5066a5fa6e36735ed8cc4f6a251046263e1a6024f009deeee3b952|zero:4|SMG_Type05 min cone 8.0 -> 0
+Scenes\Locations\L10\L10_Main.zip|Scenes/Locations/L10/L10_Main.prp|1867142|4|1ad3b99b167daa0cd4b231cd3584ca2f6b81a26323ede5d0ac662402e2835030|zero:4|SMG_Type05 max cone 18.0 -> 0
+Scenes\Locations\L10\L10_Main.zip|Scenes/Locations/L10/L10_Main.prp|1868508|4|5d96a77c55b4ac1eea2d77815396c4349292b85e3b07beaca6aff933e7ef8752|zero:4|HG_DesertEagle growth 0.2 -> 0
+Scenes\Locations\L10\L10_Main.zip|Scenes/Locations/L10/L10_Main.prp|1868513|4|fedcca07b1ccdacce623cb6d8afdeed0314e8508d763e228871f18d4e0ebb7c4|zero:4|HG_DesertEagle min cone 6.0 -> 0
+Scenes\Locations\L10\L10_Main.zip|Scenes/Locations/L10/L10_Main.prp|1868518|4|f523ae6cdb082f6b242c14aa86c0925f29e3671f98c7c283ebafedad2cd40838|zero:4|HG_DesertEagle max cone 14.0 -> 0
+Scenes\Locations\L10\L10_Main.zip|Scenes/Locations/L10/L10_Main.prp|1869884|4|d99e58435243d9fef9c88273b8d553b4fba4d0baf8009d29eae74fa99e0d9f57|zero:4|HG_M9Beretta growth 0.5 -> 0
+Scenes\Locations\L10\L10_Main.zip|Scenes/Locations/L10/L10_Main.prp|1869889|4|4f4b9b7d8b86633e2824e2f439819357b0cd010ab410ea1a691b12c5f94e91e0|zero:4|HG_M9Beretta min cone 4.0 -> 0
+Scenes\Locations\L10\L10_Main.zip|Scenes/Locations/L10/L10_Main.prp|1869894|4|d9fc8a51763953481a1808af3156bcb8144c2f925e96dec623c886f6d9d975b2|zero:4|HG_M9Beretta max cone 12.0 -> 0
+Scenes\Locations\L10\L10_Main.zip|Scenes/Locations/L10/L10_Main.prp|1871260|4|c1fe02afdb071158fc0a6fbae7297ea436048f2942b13332de3985be052e24a1|zero:4|Rifle_Type88 growth 0.35 -> 0
+Scenes\Locations\L10\L10_Main.zip|Scenes/Locations/L10/L10_Main.prp|1871265|4|8502957747a29907927566be940a9b39fee0a15dd471ba428eb9eedd15aa80e7|zero:4|Rifle_Type88 min cone 20.0 -> 0
+Scenes\Locations\L10\L10_Main.zip|Scenes/Locations/L10/L10_Main.prp|1871270|4|5d5d32c7cf8e2ca77d9af6bf35a0ba5cd09074ccb4f3871aba6f67420b324a57|zero:4|Rifle_Type88 max cone 40.0 -> 0
+Scenes\Locations\L10\L10_Main.zip|Scenes/Locations/L10/L10_Main.prp|1872636|4|0b9d79ff0fc4d0a77ef398763bbe45c445501e826219f2b6a1aa709411ab631d|zero:4|Rifle_Type88_S growth 0.05 -> 0
+Scenes\Locations\L10\L10_Main.zip|Scenes/Locations/L10/L10_Main.prp|1872641|4|8502957747a29907927566be940a9b39fee0a15dd471ba428eb9eedd15aa80e7|zero:4|Rifle_Type88_S min cone 20.0 -> 0
+Scenes\Locations\L10\L10_Main.zip|Scenes/Locations/L10/L10_Main.prp|1872646|4|5d5d32c7cf8e2ca77d9af6bf35a0ba5cd09074ccb4f3871aba6f67420b324a57|zero:4|Rifle_Type88_S max cone 40.0 -> 0
+Scenes\Locations\L11\L11_Main.zip|Scenes/Locations/L11/L11_Main.prp|1311894|4|d99e58435243d9fef9c88273b8d553b4fba4d0baf8009d29eae74fa99e0d9f57|zero:4|HG_M9Beretta growth 0.5 -> 0
+Scenes\Locations\L11\L11_Main.zip|Scenes/Locations/L11/L11_Main.prp|1311899|4|4f4b9b7d8b86633e2824e2f439819357b0cd010ab410ea1a691b12c5f94e91e0|zero:4|HG_M9Beretta min cone 4.0 -> 0
+Scenes\Locations\L11\L11_Main.zip|Scenes/Locations/L11/L11_Main.prp|1311904|4|d9fc8a51763953481a1808af3156bcb8144c2f925e96dec623c886f6d9d975b2|zero:4|HG_M9Beretta max cone 12.0 -> 0
+Scenes\Locations\L11\L11_Main.zip|Scenes/Locations/L11/L11_Main.prp|1313270|4|e0fb2d87992a9fc79e7729163ad2aea5efbf14806711292c8c46e873bac1a253|zero:4|Rifle_Type95_C growth 0.4 -> 0
+Scenes\Locations\L11\L11_Main.zip|Scenes/Locations/L11/L11_Main.prp|1313275|4|80c8a717ccd70c8809eb78e6a9591c003e11c721fe0ccaf62fd592abda1a5593|zero:4|Rifle_Type95_C min cone 10.0 -> 0
+Scenes\Locations\L11\L11_Main.zip|Scenes/Locations/L11/L11_Main.prp|1313280|4|8502957747a29907927566be940a9b39fee0a15dd471ba428eb9eedd15aa80e7|zero:4|Rifle_Type95_C max cone 20.0 -> 0
+Scenes\Locations\L11\L11_Main.zip|Scenes/Locations/L11/L11_Main.prp|1314646|4|2f0d6f3d65a7e28c4223e4389106e46f1e9010a2bd724d35f9794cb8a86d7c68|zero:4|MG_GP_Type88 growth 0.7 -> 0
+Scenes\Locations\L11\L11_Main.zip|Scenes/Locations/L11/L11_Main.prp|1314651|4|8502957747a29907927566be940a9b39fee0a15dd471ba428eb9eedd15aa80e7|zero:4|MG_GP_Type88 min cone 20.0 -> 0
+Scenes\Locations\L11\L11_Main.zip|Scenes/Locations/L11/L11_Main.prp|1314656|4|409303c5035263c102682239f8d654e7e194daae6235aff347c036576a261d96|zero:4|MG_GP_Type88 max cone 30.0 -> 0
+Scenes\Locations\L11\L11_Main.zip|Scenes/Locations/L11/L11_Main.prp|1318759|4|bbe1d6b54f890c9431839072d39fcb11e98717384223934286b95f5c23a7dfa8|zero:4|SMG_MAC_10 growth 1.8 -> 0
+Scenes\Locations\L11\L11_Main.zip|Scenes/Locations/L11/L11_Main.prp|1318764|4|4f4b9b7d8b86633e2824e2f439819357b0cd010ab410ea1a691b12c5f94e91e0|zero:4|SMG_MAC_10 min cone 4.0 -> 0
+Scenes\Locations\L11\L11_Main.zip|Scenes/Locations/L11/L11_Main.prp|1318769|4|80c8a717ccd70c8809eb78e6a9591c003e11c721fe0ccaf62fd592abda1a5593|zero:4|SMG_MAC_10 max cone 10.0 -> 0
+Scenes\Locations\L11\L11_Main.zip|Scenes/Locations/L11/L11_Main.prp|1320135|4|42cbbe7ad6950d50bb1d8381d7e2d7f9e49ac53d0134e46b5852e49d0cdc66b7|zero:4|SMG_MPi69 growth 1.7 -> 0
+Scenes\Locations\L11\L11_Main.zip|Scenes/Locations/L11/L11_Main.prp|1320140|4|4f4b9b7d8b86633e2824e2f439819357b0cd010ab410ea1a691b12c5f94e91e0|zero:4|SMG_MPi69 min cone 4.0 -> 0
+Scenes\Locations\L11\L11_Main.zip|Scenes/Locations/L11/L11_Main.prp|1320145|4|80c8a717ccd70c8809eb78e6a9591c003e11c721fe0ccaf62fd592abda1a5593|zero:4|SMG_MPi69 max cone 10.0 -> 0
+Scenes\Locations\L11\L11_Main.zip|Scenes/Locations/L11/L11_Main.prp|1321511|4|2f0d6f3d65a7e28c4223e4389106e46f1e9010a2bd724d35f9794cb8a86d7c68|zero:4|Rifle_zastavam85 growth 0.7 -> 0
+Scenes\Locations\L11\L11_Main.zip|Scenes/Locations/L11/L11_Main.prp|1321516|4|fedcca07b1ccdacce623cb6d8afdeed0314e8508d763e228871f18d4e0ebb7c4|zero:4|Rifle_zastavam85 min cone 6.0 -> 0
+Scenes\Locations\L11\L11_Main.zip|Scenes/Locations/L11/L11_Main.prp|1321521|4|f523ae6cdb082f6b242c14aa86c0925f29e3671f98c7c283ebafedad2cd40838|zero:4|Rifle_zastavam85 max cone 14.0 -> 0
+Scenes\Locations\L11\L11_Main.zip|Scenes/Locations/L11/L11_Main.prp|1322887|4|2f0d6f3d65a7e28c4223e4389106e46f1e9010a2bd724d35f9794cb8a86d7c68|zero:4|SMG_Type05 growth 0.7 -> 0
+Scenes\Locations\L11\L11_Main.zip|Scenes/Locations/L11/L11_Main.prp|1322892|4|03e3c2420f5066a5fa6e36735ed8cc4f6a251046263e1a6024f009deeee3b952|zero:4|SMG_Type05 min cone 8.0 -> 0
+Scenes\Locations\L11\L11_Main.zip|Scenes/Locations/L11/L11_Main.prp|1322897|4|1ad3b99b167daa0cd4b231cd3584ca2f6b81a26323ede5d0ac662402e2835030|zero:4|SMG_Type05 max cone 18.0 -> 0
+Scenes\Locations\L11\L11_Main.zip|Scenes/Locations/L11/L11_Main.prp|1324263|4|2f0d6f3d65a7e28c4223e4389106e46f1e9010a2bd724d35f9794cb8a86d7c68|zero:4|SMG_Type05 growth 0.7 -> 0
+Scenes\Locations\L11\L11_Main.zip|Scenes/Locations/L11/L11_Main.prp|1324268|4|03e3c2420f5066a5fa6e36735ed8cc4f6a251046263e1a6024f009deeee3b952|zero:4|SMG_Type05 min cone 8.0 -> 0
+Scenes\Locations\L11\L11_Main.zip|Scenes/Locations/L11/L11_Main.prp|1324273|4|1ad3b99b167daa0cd4b231cd3584ca2f6b81a26323ede5d0ac662402e2835030|zero:4|SMG_Type05 max cone 18.0 -> 0
+Scenes\Locations\L11\L11_Main.zip|Scenes/Locations/L11/L11_Main.prp|1325639|4|d99e58435243d9fef9c88273b8d553b4fba4d0baf8009d29eae74fa99e0d9f57|zero:4|HG_M9Beretta growth 0.5 -> 0
+Scenes\Locations\L11\L11_Main.zip|Scenes/Locations/L11/L11_Main.prp|1325644|4|4f4b9b7d8b86633e2824e2f439819357b0cd010ab410ea1a691b12c5f94e91e0|zero:4|HG_M9Beretta min cone 4.0 -> 0
+Scenes\Locations\L11\L11_Main.zip|Scenes/Locations/L11/L11_Main.prp|1325649|4|d9fc8a51763953481a1808af3156bcb8144c2f925e96dec623c886f6d9d975b2|zero:4|HG_M9Beretta max cone 12.0 -> 0
+Scenes\Locations\L11\L11_Main.zip|Scenes/Locations/L11/L11_Main.prp|1327015|4|d99e58435243d9fef9c88273b8d553b4fba4d0baf8009d29eae74fa99e0d9f57|zero:4|HG_M9Beretta growth 0.5 -> 0
+Scenes\Locations\L11\L11_Main.zip|Scenes/Locations/L11/L11_Main.prp|1327020|4|4f4b9b7d8b86633e2824e2f439819357b0cd010ab410ea1a691b12c5f94e91e0|zero:4|HG_M9Beretta min cone 4.0 -> 0
+Scenes\Locations\L11\L11_Main.zip|Scenes/Locations/L11/L11_Main.prp|1327025|4|d9fc8a51763953481a1808af3156bcb8144c2f925e96dec623c886f6d9d975b2|zero:4|HG_M9Beretta max cone 12.0 -> 0
+Scenes\Locations\L11\L11_Main.zip|Scenes/Locations/L11/L11_Main.prp|1328391|4|0b9d79ff0fc4d0a77ef398763bbe45c445501e826219f2b6a1aa709411ab631d|zero:4|Rifle_Type88_S growth 0.05 -> 0
+Scenes\Locations\L11\L11_Main.zip|Scenes/Locations/L11/L11_Main.prp|1328396|4|8502957747a29907927566be940a9b39fee0a15dd471ba428eb9eedd15aa80e7|zero:4|Rifle_Type88_S min cone 20.0 -> 0
+Scenes\Locations\L11\L11_Main.zip|Scenes/Locations/L11/L11_Main.prp|1328401|4|5d5d32c7cf8e2ca77d9af6bf35a0ba5cd09074ccb4f3871aba6f67420b324a57|zero:4|Rifle_Type88_S max cone 40.0 -> 0
