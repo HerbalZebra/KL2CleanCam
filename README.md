@@ -1,5 +1,7 @@
 # KL2CleanCam
 
+![KL2CleanCam](images/header.jpg)
+
 ASI plugin for **Kane & Lynch 2: Dog Days** (Steam v1.2) that removes the camcorder post-processing, lens flares, light streaks, chromatic aberration, the timecode counter and camera shake, and adds an FOV multiplier.
 
 ## Features
@@ -10,6 +12,8 @@ ASI plugin for **Kane & Lynch 2: Dog Days** (Steam v1.2) that removes the camcor
 - Adjustable FOV
 - Optional data patches: no bullet spread (single-player) and no hit markers
 - Every feature can be switched on or off in `KL2CleanCam.ini`
+
+![Features](images/features.jpg)
 
 ## Installing (players)
 
