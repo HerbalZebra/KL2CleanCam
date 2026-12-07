@@ -170,6 +170,9 @@ static void install(HMODULE self) {
         static const unsigned char sigTracker[] = { 0x6A, 0xFF, 0x68, 0x89, 0x22, 0xAD, 0x00, 0x64, 0xA1, 0x00, 0x00, 0x00, 0x00 };
         static const unsigned char retStub[]    = { 0x33, 0xC0, 0xC2, 0x08, 0x00 };   /* xor eax,eax ; ret 8 */
         if (same(0x008E2060, sigTracker, sizeof(sigTracker))) write_mem(0x008E2060, retStub, sizeof(retStub));
+        /* checkpoint timecode (pops up at checkpoints and on the death screen): ZCheckpointDisplay draw */
+        static const unsigned char sigCheckpoint[] = { 0x83, 0xEC, 0x50, 0x56, 0x8B, 0xF1, 0xD9, 0x46, 0x38 };
+        if (same(0x006E5320, sigCheckpoint, sizeof(sigCheckpoint))) write_mem(0x006E5320, retStub, sizeof(retStub));
     }
 
     /* camera shake: shake / wind shake / explicit shake messages are ignored */

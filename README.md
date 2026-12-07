@@ -14,7 +14,7 @@ ASI plugin for **Kane & Lynch 2: Dog Days** (Steam v1.2) that removes the camcor
 ## Installing (players)
 
 1. Install [KL2Fix](https://github.com/Tervel1337/KL2Fix) first.
-2. Download `KL2CleanCam_v1.0_GitHub.zip` from [Releases](https://github.com/HerbalZebra/KL2CleanCam/releases) (not the green Code > Download ZIP button, which is source code only).
+2. Download `KL2CleanCam_v1.1_GitHub.zip` from [Releases](https://github.com/HerbalZebra/KL2CleanCam/releases) (not the green Code > Download ZIP button, which is source code only).
 3. Extract everything into the game folder, next to `KL2.exe`
    (usually `C:\Program Files (x86)\Steam\steamapps\common\Kane & Lynch 2 - Dog Days`).
 4. Start the game. Settings are in `KL2CleanCam.ini`; every feature can be switched off.
@@ -59,3 +59,8 @@ The output is `src/KL2CleanCam.asi`. It is byte-for-byte identical to the releas
 ## Credits
 
 Tervel1337 for KL2Fix. Made with AI assistance (Claude).
+
+## Changelog
+
+- **v1.1** - Also removes the timecode counter that pops up at checkpoints and on the death screen.
+- **v1.0** - First release.
